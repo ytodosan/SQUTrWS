@@ -1,0 +1,183 @@
+= MetaData.Schema.UId "5054ea20-8f30-4887-b77e-740e0c7bb390"
+= MetaData.Schema.A2 "SQUYacht"
+= MetaData.Schema.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
+= MetaData.Schema.B6 "f2521ea7-9f79-4c43-8188-be50b522df38"
+= MetaData.Schema.EG1.UId "35ed072d-b64b-48d9-a321-be185b27409b"
+= MetaData.Schema.EG1.A2 "SQUYachtEventsProcess"
+= MetaData.Schema.EG1.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "0.0.0.0"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D29 "null"
++ MetaData.Schema.D30 "null"
++ MetaData.Schema.D31 "null"
++ MetaData.Schema.D4 "3536e54a-7c65-45a5-a0e0-af11ef373936"
++ MetaData.Schema.D2 {
+  "UId": "3536e54a-7c65-45a5-a0e0-af11ef373936",
+  "A2": "SQUName",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "6f71e54c-1960-40c9-94f6-073fd67699ab",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E2": 1,
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "3bbb49a7-555b-5058-2106-57867de7481f",
+  "A2": "SQUPassengerCount",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "15f24565-be39-910f-dd68-e5b31326f0d7",
+  "A2": "SQUCrewCount",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "4f0733e8-34ab-9602-dd5f-3cc6a789b172",
+  "A2": "SQUPrice",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6",
+  "E12": {
+    "FB1": 2,
+    "FB2": "SQUYachtMinPrice"
+  }
+}
++ MetaData.Schema.D2 {
+  "UId": "1dda3653-6228-1c8c-e078-86434ad5a736",
+  "A2": "SQUComment",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E25": true
+}
++ MetaData.Schema.D2 {
+  "UId": "a762558b-f1cd-7b8b-9fe1-985af5a29fba",
+  "A2": "SQUStatus",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "c8e3f71b-bd30-472e-881e-25beb9caaae0",
+  "E6": true,
+  "E20": true,
+  "E12": {
+    "FB1": 1,
+    "FB2": "3b643fdd-521e-4f7d-993f-5517a9ffe31f"
+  },
+  "E17": "SQUStatusId",
+  "E18": "SQUStatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "7405ced1-5a72-dce6-2b7a-11c21f23fe87",
+  "A2": "SQUDriveType",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "fc108680-7535-451d-b2e7-37ed206c6347",
+  "E6": true,
+  "E20": true,
+  "E17": "SQUDriveTypeId",
+  "E18": "SQUDriveTypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "e65e4394-f349-92a4-4209-862f81b17c62",
+  "A2": "SQUManager",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E12": {
+    "FB1": 3,
+    "FB2": "4f367ca9-549b-4a1a-b64e-a40123f52ac0"
+  },
+  "E17": "SQUManagerId",
+  "E18": "SQUManagerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "d7b5d832-9bb9-a43e-122b-de1c5890e246",
+  "A2": "SQUCaptain",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "SQUCaptainId",
+  "E18": "SQUCaptainName"
+}
++ MetaData.Schema.D2 {
+  "UId": "e343021f-86b8-4b9e-0731-be56e7230de7",
+  "A2": "SQULength",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
+~ MetaData.Schema.D2 [
+  "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+  "e80190a5-03b2-4095-90f7-a193a960adee",
+  "ebf6bb93-8aa6-4a01-900d-c6ea67affe21",
+  "9928edec-4272-425a-93bb-48743fee4b04",
+  "3015559e-cbc6-406a-88af-07f7930be832",
+  "3fabd836-6a53-4d8d-9069-6df88d9dae1e",
+  "3536e54a-7c65-45a5-a0e0-af11ef373936",
+  "3bbb49a7-555b-5058-2106-57867de7481f",
+  "15f24565-be39-910f-dd68-e5b31326f0d7",
+  "4f0733e8-34ab-9602-dd5f-3cc6a789b172",
+  "1dda3653-6228-1c8c-e078-86434ad5a736",
+  "a762558b-f1cd-7b8b-9fe1-985af5a29fba",
+  "7405ced1-5a72-dce6-2b7a-11c21f23fe87",
+  "e65e4394-f349-92a4-4209-862f81b17c62",
+  "d7b5d832-9bb9-a43e-122b-de1c5890e246",
+  "e343021f-86b8-4b9e-0731-be56e7230de7"
+]
+= MetaData.Schema.D20.A2 "SQUYachtEvents"
++ MetaData.Schema.D20.FA1 false
++ MetaData.Schema.D20.FA2 false
++ MetaData.Schema.D20.FA3 false
+= MetaData.Schema.D20.FA4 false
+= MetaData.Schema.D20.FA5 false
+= MetaData.Schema.D20.FA6 false
+= MetaData.Schema.D20.FA7 false
++ MetaData.Schema.D20.FA8 false
++ MetaData.Schema.D20.FA9 false
++ MetaData.Schema.D20.FA10 false
+= MetaData.Schema.D20.FA11 false
+= MetaData.Schema.D20.FA12 false
++ MetaData.Schema.D20.FA16 false
++ MetaData.Schema.D20.FA13 false
++ MetaData.Schema.D20.FA14 false
+= MetaData.Schema.D20.FA15 false
++ MetaData.Schema.D20.FA17 false
+= MetaData.Schema.D36.A3 "5054ea20-8f30-4887-b77e-740e0c7bb390"
+= MetaData.Schema.D36.BS1 false
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

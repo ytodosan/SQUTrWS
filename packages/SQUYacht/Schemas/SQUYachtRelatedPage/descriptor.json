@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "ffbfe168-09ae-475e-a589-5d99bd60a46e",
+    "Name": "SQUYachtRelatedPage",
+    "ModifiedOnUtc": "\/Date(1793620949000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Yacht (Page settings)",
+    "DependsOn": []
+  }
+}

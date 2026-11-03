@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+    "Name": "SQUYacht",
+    "ModifiedOnUtc": "\/Date(1793698934000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Yacht",
+    "DependsOn": []
+  }
+}

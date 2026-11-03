@@ -1,0 +1,7 @@
+<Project>
+	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
+		<Compile Include="$(PkgPath)/SQUYacht/Schemas/SQUYacht/SQUYacht.cs" Condition="Exists('$(PkgPath)/SQUYacht/Schemas/SQUYacht/SQUYacht.cs')" />
+		<Compile Include="$(PkgPath)/SQUYacht/Schemas/SQUYachtDriveType/SQUYachtDriveType.cs" Condition="Exists('$(PkgPath)/SQUYacht/Schemas/SQUYachtDriveType/SQUYachtDriveType.cs')" />
+		<Compile Include="$(PkgPath)/SQUYacht/Schemas/SQUYachtStatus/SQUYachtStatus.cs" Condition="Exists('$(PkgPath)/SQUYacht/Schemas/SQUYachtStatus/SQUYachtStatus.cs')" />
+	</ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "87e1cd0e-3ab5-4047-8cf5-18398c21706b",
+    "Name": "SQUYacht_Detail",
+    "ModifiedOnUtc": "\/Date(1793620949000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacht detail",
+    "DependsOn": []
+  }
+}

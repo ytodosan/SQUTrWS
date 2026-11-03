@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Yacht" />
+			<Item Name="Columns.SQUCaptain.Caption" Value="Captain" />
+			<Item Name="Columns.SQUComment.Caption" Value="Comment" />
+			<Item Name="Columns.SQUCrewCount.Caption" Value="Crew count" />
+			<Item Name="Columns.SQUDriveType.Caption" Value="Drive type" />
+			<Item Name="Columns.SQULength.Caption" Value="Length, ft" />
+			<Item Name="Columns.SQUManager.Caption" Value="Manager" />
+			<Item Name="Columns.SQUName.Caption" Value="Name" />
+			<Item Name="Columns.SQUPassengerCount.Caption" Value="Passenger count" />
+			<Item Name="Columns.SQUPrice.Caption" Value="Price per day, USD" />
+			<Item Name="Columns.SQUStatus.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>
