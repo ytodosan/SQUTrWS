@@ -2,13 +2,12 @@
   "Descriptor": {
     "UId": "7c189ce3-46ad-4603-b7b8-7f5721962b0a",
     "Name": "SQUYacht_ListPage",
-    "ModifiedOnUtc": "\/Date(1793620949000)\/",
+    "ModifiedOnUtc": "\/Date(1793969845000)\/",
     "Parent": {
       "UId": "b7b898d0-8c77-4953-c097-23fa6800da02",
       "Name": "ListPageV3Template"
     },
     "ManagerName": "ClientUnitSchemaManager",
-    "Caption": "Yacht list page",
-    "DependsOn": []
+    "Caption": "Yacht list page"
   }
 }

@@ -13,6 +13,8 @@
 			<Item Name="Columns.SQUPassengerCount.Caption" Value="Passenger count" />
 			<Item Name="Columns.SQUPrice.Caption" Value="Price per day, USD" />
 			<Item Name="Columns.SQUStatus.Caption" Value="Status" />
+			<Item Name="Columns.SQUTicketPrice.Caption" Value="Ticket price" />
+			<Item Name="Columns.SQUYachtNumber.Caption" Value="Yacht number" />
 		</Items>
 	</Group>
 </Resources>

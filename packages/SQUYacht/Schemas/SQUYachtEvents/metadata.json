@@ -1,0 +1,24 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "01459bfc-d159-4ea8-9e19-d8c68a73eaa7",
+      "A2": "SQUYachtEvents",
+      "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "161a7210-164a-ec20-9b62-b6f5c5b81878",
+          "A2": "ValueIsTooBig",
+          "A3": "01459bfc-d159-4ea8-9e19-d8c68a73eaa7",
+          "A4": "01459bfc-d159-4ea8-9e19-d8c68a73eaa7",
+          "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078"
+        }
+      ],
+      "B3": [],
+      "B6": "f2521ea7-9f79-4c43-8188-be50b522df38",
+      "B8": "10.0.0.858",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}

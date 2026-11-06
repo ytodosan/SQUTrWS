@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "03d1b571-f50f-41c0-b247-0d1942565935",
+    "Name": "SQUYachtBusinessRule",
+    "ModifiedOnUtc": "\/Date(1793801245000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Yacht (Business rules)",
+    "DependsOn": []
+  }
+}

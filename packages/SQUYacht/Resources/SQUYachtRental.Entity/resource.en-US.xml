@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Yacht rentals" />
+			<Item Name="Columns.SQUCharterAgent.Caption" Value="Charter agent" />
+			<Item Name="Columns.SQUComment.Caption" Value="Comment" />
+			<Item Name="Columns.SQUCustomer.Caption" Value="Customer" />
+			<Item Name="Columns.SQUParentYacht.Caption" Value="Yacht" />
+			<Item Name="Columns.SQURentalAmount.Caption" Value="Rental amount" />
+			<Item Name="Columns.SQURentalEnd.Caption" Value="Rental end" />
+			<Item Name="Columns.SQURentalStart.Caption" Value="Rental start" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,35 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "cf325eea-95c8-4e38-82e8-42e6472baa24",
+      "A2": "SQUYachtRentalRelatedPage",
+      "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "f2521ea7-9f79-4c43-8188-be50b522df38",
+      "B8": "10.0.0.858",
+      "AD1": "4ba7f016-077a-4c7e-86b9-dd8151f2b233",
+      "AD2": "EntitySchemaManager",
+      "AD3": "RelatedPage",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+  "Pages": [
+    {
+      "UId": "c7cfbf0d-a382-9dd8-8078-d99c873cbfb6",
+      "PageSchemaUId": "bcfe0335-97c6-4c45-8795-0099e2ddd99b",
+      "IsDefault": true,
+      "IsSspDefault": false,
+      "Actions": {
+        "Add": false
+      },
+      "Role": "a29a3ba5-4b0d-de11-9a51-005056c00008",
+      "TypeColumnValue": null
+    }
+  ],
+  "TypeColumnUId": null
+}
+    }
+  }
+}

@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "1ce1d38f-aef1-4000-a4cb-f0ff567f52ff",
+    "Name": "SQUYachtRental3Inserts",
+    "ModifiedOnUtc": "\/Date(1793889329000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Add 3 rentals",
+    "DependsOn": []
+  }
+}

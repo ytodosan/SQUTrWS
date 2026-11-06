@@ -3,14 +3,14 @@
     "UId": "f2521ea7-9f79-4c43-8188-be50b522df38",
     "Name": "SQUYacht",
     "Type": 1,
-    "ModifiedOnUtc": "\/Date(1731959136000)\/",
+    "ModifiedOnUtc": "\/Date(1793716969000)\/",
     "Maintainer": "Customer",
     "ProjectPath": "Files/SQUYacht.csproj",
+    "Description": "#OriginalMaintainer:Customer",
     "DependsOn": [
       {
-        "UId": "012e2e14-082b-ac2b-da5a-2fc87bad41d4",
-        "PackageVersion": "7.8.0",
-        "Name": "CrtCore",
+        "UId": "2aa84bbb-ab2a-4877-99b2-71042a3843e2",
+        "Name": "SQUMain",
         "Type": 1
       }
     ]

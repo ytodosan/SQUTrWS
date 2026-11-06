@@ -17,6 +17,7 @@
 + MetaData.Schema.D29 "null"
 + MetaData.Schema.D30 "null"
 + MetaData.Schema.D31 "null"
++ MetaData.Schema.D38 true
 + MetaData.Schema.D4 "3536e54a-7c65-45a5-a0e0-af11ef373936"
 + MetaData.Schema.D2 {
   "UId": "3536e54a-7c65-45a5-a0e0-af11ef373936",
@@ -131,6 +132,28 @@
   "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
   "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
 }
++ MetaData.Schema.D2 {
+  "UId": "465be400-953d-8c0e-180d-de87da1345ae",
+  "A2": "SQUTicketPrice",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
+}
++ MetaData.Schema.D2 {
+  "UId": "299092a6-3bd9-0bb9-130e-347785d80d92",
+  "A2": "SQUYachtNumber",
+  "A3": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A4": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+  "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+  "S2": "325a73b8-0f47-44a0-8412-7606f78003ac",
+  "E5": false,
+  "E12": {
+    "FB1": 4,
+    "FB4": "Y-",
+    "FB5": 2
+  }
+}
 ~ MetaData.Schema.D2 [
   "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
   "e80190a5-03b2-4095-90f7-a193a960adee",
@@ -147,7 +170,9 @@
   "7405ced1-5a72-dce6-2b7a-11c21f23fe87",
   "e65e4394-f349-92a4-4209-862f81b17c62",
   "d7b5d832-9bb9-a43e-122b-de1c5890e246",
-  "e343021f-86b8-4b9e-0731-be56e7230de7"
+  "e343021f-86b8-4b9e-0731-be56e7230de7",
+  "465be400-953d-8c0e-180d-de87da1345ae",
+  "299092a6-3bd9-0bb9-130e-347785d80d92"
 ]
 = MetaData.Schema.D20.A2 "SQUYachtEvents"
 + MetaData.Schema.D20.FA1 false

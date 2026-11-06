@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "06d229ea-af85-46aa-944f-c78bcbdb68e9",
+    "Name": "SQUYachtAvgPrice",
+    "ModifiedOnUtc": "\/Date(1793960639000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Yacht avg price",
+    "DependsOn": []
+  }
+}

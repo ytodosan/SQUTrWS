@@ -3,6 +3,7 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="Yacht list page" />
+			<Item Name="LocalizableStrings.PDS_SQUYachtRentalSQUParentYacht_SQURentalAmount_xmfhskx.Value" Value="Rentals Sum" />
 		</Items>
 	</Group>
 </Resources>

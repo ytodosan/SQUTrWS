@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "cf325eea-95c8-4e38-82e8-42e6472baa24",
+    "Name": "SQUYachtRentalRelatedPage",
+    "ModifiedOnUtc": "\/Date(1793870771000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Yacht rentals (Page settings)",
+    "DependsOn": []
+  }
+}

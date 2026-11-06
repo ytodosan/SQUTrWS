@@ -17,7 +17,6 @@ define("SQUYacht_ListPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 				"operation": "merge",
 				"name": "FolderTree",
 				"values": {
-					"sourceSchemaName": "FolderTree",
 					"rootSchemaName": "SQUYacht"
 				}
 			},
@@ -30,21 +29,60 @@ define("SQUYacht_ListPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 							"id": "f252f581-0ccf-44ac-b7c9-c00df2ad9919",
 							"code": "PDS_SQUName",
 							"caption": "#ResourceString(PDS_SQUName)#",
-							"dataValueType": 1
+							"dataValueType": 1,
+							"width": 155.99609375,
+							"sticky": true
 						},
 						{
-							"id": "c8689d78-80ba-4e71-8cf2-fa478e3be5bc",
-							"code": "PDS_CreatedOn",
-							"caption": "#ResourceString(PDS_CreatedOn)#",
-							"dataValueType": 7
+							"id": "1cac839e-13af-e0ff-4b60-2b53c43cd119",
+							"code": "PDS_SQUStatus",
+							"caption": "#ResourceString(PDS_SQUStatus)#",
+							"dataValueType": 10,
+							"width": 153
 						},
 						{
-							"id": "fd4b3485-a46e-4219-b775-adef1210fe51",
-							"code": "PDS_CreatedBy",
-							"caption": "#ResourceString(PDS_CreatedBy)#",
-							"dataValueType": 10
+							"id": "6472c887-e8bc-d40c-5c19-7d8e74b2d688",
+							"code": "PDS_SQUManager",
+							"caption": "#ResourceString(PDS_SQUManager)#",
+							"dataValueType": 10,
+							"width": 166
 						},
-					]
+						{
+							"id": "445f53d8-5b91-0dce-41ca-99ffa2e6cebf",
+							"code": "PDS_SQUYachtNumber",
+							"caption": "#ResourceString(PDS_SQUYachtNumber)#",
+							"dataValueType": 27
+						},
+						{
+							"id": "2c176f62-0f0b-581b-855f-78acce22c3c6",
+							"code": "PDS_SQUYachtRentalSQUParentYacht_SQURentalAmount_xmfhskx",
+							"caption": "#ResourceString(PDS_SQUYachtRentalSQUParentYacht_SQURentalAmount_xmfhskx)#",
+							"dataValueType": 32
+						}
+					],
+					"features": {
+						"rows": {
+							"selection": {
+								"enable": true,
+								"multiple": true
+							}
+						},
+						"editable": {
+							"enable": true,
+							"itemsCreation": true,
+							"floatingEditPanel": true
+						},
+						"header": {
+							"visible": true
+						},
+						"columns": {
+							"dragAndDrop": true,
+							"resizing": true,
+							"sorting": true,
+							"adding": false
+						}
+					},
+					"visible": true
 				}
 			},
 			{
@@ -79,14 +117,24 @@ define("SQUYacht_ListPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 							"path": "PDS.SQUName"
 						}
 					},
-					"PDS_CreatedOn": {
+					"PDS_SQUStatus": {
 						"modelConfig": {
-							"path": "PDS.CreatedOn"
+							"path": "PDS.SQUStatus"
 						}
 					},
-					"PDS_CreatedBy": {
+					"PDS_SQUManager": {
 						"modelConfig": {
-							"path": "PDS.CreatedBy"
+							"path": "PDS.SQUManager"
+						}
+					},
+					"PDS_SQUYachtNumber": {
+						"modelConfig": {
+							"path": "PDS.SQUYachtNumber"
+						}
+					},
+					"PDS_SQUYachtRentalSQUParentYacht_SQURentalAmount_xmfhskx": {
+						"modelConfig": {
+							"path": "PDS.SQUYachtRentalSQUParentYacht_SQURentalAmount_xmfhskx"
 						}
 					}
 				}
@@ -101,7 +149,28 @@ define("SQUYacht_ListPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"config"
 				],
 				"values": {
-					"entitySchemaName": "SQUYacht"
+					"entitySchemaName": "SQUYacht",
+					"attributes": {
+						"SQUName": {
+							"path": "SQUName"
+						},
+						"SQUStatus": {
+							"path": "SQUStatus"
+						},
+						"SQUManager": {
+							"path": "SQUManager"
+						},
+						"SQUYachtNumber": {
+							"path": "SQUYachtNumber"
+						},
+						"SQUYachtRentalSQUParentYacht_SQURentalAmount_xmfhskx": {
+							"type": "Aggregation",
+							"path": "[SQUYachtRental:SQUParentYacht].SQURentalAmount",
+							"aggregationConfig": {
+								"aggregationFunction": "Sum"
+							}
+						}
+					}
 				}
 			}
 		]/**SCHEMA_MODEL_CONFIG_DIFF*/,

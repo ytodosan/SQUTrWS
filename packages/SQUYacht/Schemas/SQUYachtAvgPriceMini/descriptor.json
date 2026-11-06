@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "9ef0eac5-5a08-4984-b66c-0cba784da26c",
+    "Name": "SQUYachtAvgPriceMini",
+    "ModifiedOnUtc": "\/Date(1793960137000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacht avg price mini"
+  }
+}

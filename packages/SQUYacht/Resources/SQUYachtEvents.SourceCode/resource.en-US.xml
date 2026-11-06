@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Yacht events" />
+			<Item Name="LocalizableStrings.ValueIsTooBig.Value" Value="We don't work with yachts so expensive" />
+		</Items>
+	</Group>
+</Resources>

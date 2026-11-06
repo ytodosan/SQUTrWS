@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "48bc0703-e085-4df5-985f-bd02e19c184e",
+    "Name": "SQUCategoryInYacht",
+    "ModifiedOnUtc": "\/Date(1793877032000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Category in yacht",
+    "DependsOn": []
+  }
+}

@@ -1,7 +1,10 @@
 <Project>
 	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
+		<Compile Include="$(PkgPath)/SQUYacht/Schemas/SQUCategoryInYacht/SQUCategoryInYacht.cs" Condition="Exists('$(PkgPath)/SQUYacht/Schemas/SQUCategoryInYacht/SQUCategoryInYacht.cs')" />
 		<Compile Include="$(PkgPath)/SQUYacht/Schemas/SQUYacht/SQUYacht.cs" Condition="Exists('$(PkgPath)/SQUYacht/Schemas/SQUYacht/SQUYacht.cs')" />
+		<Compile Include="$(PkgPath)/SQUYacht/Schemas/SQUYachtCategory/SQUYachtCategory.cs" Condition="Exists('$(PkgPath)/SQUYacht/Schemas/SQUYachtCategory/SQUYachtCategory.cs')" />
 		<Compile Include="$(PkgPath)/SQUYacht/Schemas/SQUYachtDriveType/SQUYachtDriveType.cs" Condition="Exists('$(PkgPath)/SQUYacht/Schemas/SQUYachtDriveType/SQUYachtDriveType.cs')" />
+		<Compile Include="$(PkgPath)/SQUYacht/Schemas/SQUYachtRental/SQUYachtRental.cs" Condition="Exists('$(PkgPath)/SQUYacht/Schemas/SQUYachtRental/SQUYachtRental.cs')" />
 		<Compile Include="$(PkgPath)/SQUYacht/Schemas/SQUYachtStatus/SQUYachtStatus.cs" Condition="Exists('$(PkgPath)/SQUYacht/Schemas/SQUYachtStatus/SQUYachtStatus.cs')" />
 	</ItemGroup>
 </Project>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="AddonConfig.Rules.e2fcd494-1e93-e3d3-0d05-3db3d424da76.Caption" Value="Set values: Ticket price" />
+			<Item Name="AddonConfig.Rules.f2d84ee5-854c-6108-cd67-c6499f609e35.Caption" Value="Make elements read-only: Yacht number" />
+			<Item Name="Caption" Value="Yacht (Business rules)" />
+		</Items>
+	</Group>
+</Resources>

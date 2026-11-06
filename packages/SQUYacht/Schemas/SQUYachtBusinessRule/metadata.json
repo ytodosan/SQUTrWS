@@ -1,0 +1,169 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "03d1b571-f50f-41c0-b247-0d1942565935",
+      "A2": "SQUYachtBusinessRule",
+      "A5": "4aa6284e-2ab0-43d9-97d9-f9c4efac0078",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "f2521ea7-9f79-4c43-8188-be50b522df38",
+      "B8": "10.0.0.858",
+      "AD1": "5054ea20-8f30-4887-b77e-740e0c7bb390",
+      "AD2": "EntitySchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "f2d84ee5-854c-6108-cd67-c6499f609e35",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "c5df1f67-0141-3814-40ac-2abe0c5921f3",
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionReadonlyElement",
+                    "UId": "c65d5e56-d463-0518-442f-4694603a382a",
+                    "BRA4": "SQUYachtNumber"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "f64ee9cb-417f-d724-a66a-12dfb72a4715",
+                "BRT2": 2
+              }
+            ],
+            "BR3": "BusinessRule_bf78597"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "e2fcd494-1e93-e3d3-0d05-3db3d424da76",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "cfa2de9e-1fc0-951c-8f4d-2c7d2906cdbb",
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionSetValues",
+                    "UId": "e56c9db7-72a2-57ad-bb60-be427531a328",
+                    "BSVS1": [
+                      {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleSetValueItem",
+                        "UId": "e0c0e4b3-5017-1d73-657f-71aa9c7d5c7e",
+                        "BRA2": {
+                          "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                          "UId": "5a5bf27d-27b1-530b-8fa0-71d0a44d4d30",
+                          "BRE1": "Float2",
+                          "BRE2": "AttributeValue",
+                          "BRX1": "SQUTicketPrice",
+                          "BRX2": "null"
+                        },
+                        "BRA3": {
+                          "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleFormulaExpression",
+                          "UId": "48da6d67-eca8-69d7-544a-e4dfdc5c8c25",
+                          "BRE2": "Formula",
+                          "BRF1": [
+                            {
+                              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.ParameterMapping",
+                              "UId": "1a867bca-388b-d248-8d7e-1ff160765e62",
+                              "BRP1": "SQUYachtIdParameter",
+                              "BRP2": {
+                                "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                                "UId": "41ab7bec-11c3-33ea-98f9-8c3bdc48cee3",
+                                "BRE2": "AttributeValue",
+                                "BRX1": "Id"
+                              }
+                            },
+                            {
+                              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.ParameterMapping",
+                              "UId": "1f515223-8763-4684-8bc9-9d426ecaaafc",
+                              "BRP1": "SQUYachtfieldValuesParameter",
+                              "BRP2": {
+                                "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleContextExpression",
+                                "UId": "10cc9933-1a0e-fee5-d062-663d77de1a85"
+                              }
+                            }
+                          ],
+                          "BRF2": {
+                            "UId": "fba0e8ae-ead8-2718-d97c-fa989b8591ce",
+                            "A2": "",
+                            "BSA1": "PowerFx",
+                            "BSA2": "#SQUYachtRecord.SQUPrice#/#SQUYachtRecord.SQUPassengerCount#",
+                            "BSA3": "Text",
+                            "BSA4": [
+                              {
+                                "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Variables.ExpressionSchemaVariable",
+                                "UId": "73ca23cc-2ae3-c84a-4a17-b0602672865b",
+                                "A2": "SQUYachtRecord",
+                                "BSD1": "Record",
+                                "BSD3": "Lookup",
+                                "BSD2": {
+                                  "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Variables.ExpressionSchemaRecordVariableConfig",
+                                  "UId": "bac5d373-485b-bb6a-1abe-ce2d8f4233ff",
+                                  "A2": "VariableConfig",
+                                  "BSE1": "SQUYacht",
+                                  "BSF2": {
+                                    "BSG1": "Parameter",
+                                    "BSG2": "SQUYachtIdParameter"
+                                  },
+                                  "BSF4": {
+                                    "BSG1": "Parameter",
+                                    "BSG2": "SQUYachtfieldValuesParameter"
+                                  },
+                                  "BSF3": []
+                                }
+                              }
+                            ],
+                            "BSA5": [
+                              {
+                                "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Parameters.ExpressionSchemaParameter",
+                                "UId": "fc94215a-d2b3-5243-691c-b76af620c0ae",
+                                "A2": "SQUYachtIdParameter",
+                                "BSC2": "Guid"
+                              },
+                              {
+                                "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Parameters.ExpressionSchemaParameter",
+                                "UId": "4a33ea99-cf0b-4b73-c784-be309970eb0b",
+                                "A2": "SQUYachtfieldValuesParameter",
+                                "BSC2": "Text"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "85c289ba-90e4-135a-9a97-7acc22714394",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "6f195480-2837-c3c4-d862-29649f948f37",
+                "BRT1": "SQUPrice"
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "5337faa8-d0c7-f2dc-ed1d-f4554ed56856",
+                "BRT1": "SQUPassengerCount"
+              }
+            ],
+            "BR3": "BusinessRule_813fe7d"
+          }
+        ]
+      }
+    }
+  }
+}

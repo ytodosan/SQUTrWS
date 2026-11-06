@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "bcfe0335-97c6-4c45-8795-0099e2ddd99b",
+    "Name": "SQUYachtRentalMini",
+    "ModifiedOnUtc": "\/Date(1793870500000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacht rentals mini"
+  }
+}
