@@ -53,3 +53,10 @@ Decision: Added themes in SQUYacht (all IBM Plex Sans Arabic): "SQU Academic Pur
 Discovery: SQU Building #ad9482 fails readability as secondary (2.86:1) - used SQU Black instead.
 Files: packages/SQUYacht/Files/themes/8c2e4f61-3a5b-4d7e-9f10-6b2a1c3d4e0{1,2,3}/
 Impact: Users pick a theme in their profile; logos/background are shared across all themes.
+
+## 2026-11-06 - Per-theme maroon background for "SQU Heritage Maroon"
+Context: Maroon theme should show a maroon/brown background while others keep the blue one.
+Decision: Shell background (CrtBackgroundConfig) is environment-wide, so the maroon theme CSS overrides it: `.squ-heritage-maroon crt-app-background .app-background .image-container img.image { content: url(data:image/svg+xml,...) }` (background-1.svg recolored with the theme's primary stops). Pushed with `clio update-theme --css-content-file`.
+Discovery: Shell adds the theme cssClassName to <body> (themeDomService.applyThemeClassToBody); crt-app-background renders img.image.main + img.image.glassmorphism inside .image-container. Rebuilding this theme with build-theme drops the override - re-append the block marked "SQU maroon background override".
+Files: packages/SQUYacht/Files/themes/8c2e4f61-3a5b-4d7e-9f10-6b2a1c3d4e03/theme.css, .branding/squ-background-maroon.svg
+Impact: Pattern for per-theme backgrounds without changing the global setting.
