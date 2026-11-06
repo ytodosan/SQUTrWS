@@ -51,6 +51,27 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "insert",
+				"name": "TabContainer_apw828z",
+				"values": {
+					"type": "crt.TabContainer",
+					"items": [],
+					"caption": "#ResourceString(TabContainer_apw828z_caption)#",
+					"iconPosition": "only-text",
+					"visible": true
+				},
+				"parentName": "Tabs",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "merge",
+				"name": "SideContainer",
+				"values": {
+					"gap": "small"
+				}
+			},
+			{
+				"operation": "insert",
 				"name": "Button_Actions",
 				"values": {
 					"type": "crt.Button",
@@ -139,7 +160,7 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					"type": "crt.Input",
 					"label": "$Resources.Strings.SQUName",
 					"control": "$SQUName",
-					"labelPosition": "auto"
+					"labelPosition": "above"
 				},
 				"parentName": "SideAreaProfileContainer",
 				"propertyName": "items",
@@ -147,21 +168,28 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "insert",
-				"name": "NumberInput_fce5iz7",
+				"name": "ComboBox_h03944g",
 				"values": {
 					"layoutConfig": {
 						"column": 1,
-						"colSpan": 1,
 						"row": 2,
+						"colSpan": 1,
 						"rowSpan": 1
 					},
-					"type": "crt.NumberInput",
-					"label": "$Resources.Strings.PDS_SQUPrice_n9p2u6j",
-					"control": "$PDS_SQUPrice_n9p2u6j",
+					"type": "crt.ComboBox",
+					"label": "$Resources.Strings.PDS_SQUStatus_ztu4clj",
+					"ariaLabel": "",
+					"isAddAllowed": true,
+					"showValueAsLink": true,
+					"labelPosition": "above",
+					"controlActions": [],
+					"listActions": [],
+					"tooltip": "",
+					"control": "$PDS_SQUStatus_ztu4clj",
+					"visible": true,
 					"readonly": false,
 					"placeholder": "",
-					"labelPosition": "auto",
-					"tooltip": ""
+					"valueDetails": null
 				},
 				"parentName": "SideAreaProfileContainer",
 				"propertyName": "items",
@@ -169,26 +197,20 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "insert",
-				"name": "NumberInput_cybw0da",
+				"name": "addRecord_bvjy4ay",
 				"values": {
-					"layoutConfig": {
-						"column": 1,
-						"colSpan": 1,
-						"row": 3,
-						"rowSpan": 1
-					},
-					"type": "crt.NumberInput",
-					"label": "$Resources.Strings.PDS_SQUTicketPrice_dr7p5tb",
-					"control": "$PDS_SQUTicketPrice_dr7p5tb",
-					"readonly": true,
-					"placeholder": "",
-					"labelPosition": "auto",
-					"tooltip": "",
-					"visible": false
+					"code": "addRecord",
+					"type": "crt.ComboboxSearchTextAction",
+					"icon": "combobox-add-new",
+					"caption": "#ResourceString(addRecord_bvjy4ay_caption)#",
+					"clicked": {
+						"request": "crt.CreateRecordFromLookupRequest",
+						"params": {}
+					}
 				},
-				"parentName": "SideAreaProfileContainer",
-				"propertyName": "items",
-				"index": 2
+				"parentName": "ComboBox_h03944g",
+				"propertyName": "listActions",
+				"index": 0
 			},
 			{
 				"operation": "insert",
@@ -196,23 +218,651 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 				"values": {
 					"layoutConfig": {
 						"column": 1,
+						"row": 3,
 						"colSpan": 1,
-						"row": 4,
 						"rowSpan": 1
 					},
 					"type": "crt.Input",
 					"label": "$Resources.Strings.PDS_SQUYachtNumber_vnysszr",
 					"control": "$PDS_SQUYachtNumber_vnysszr",
 					"placeholder": "",
-					"tooltip": "",
+					"tooltip": "$Resources.Strings.Input_aebhmw9_tooltip",
 					"readonly": true,
 					"multiline": false,
-					"labelPosition": "auto",
+					"labelPosition": "above",
 					"visible": true
 				},
 				"parentName": "SideAreaProfileContainer",
 				"propertyName": "items",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "NumberInput_fce5iz7",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 4,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.NumberInput",
+					"label": "$Resources.Strings.PDS_SQUPrice_n9p2u6j",
+					"control": "$PDS_SQUPrice_n9p2u6j",
+					"readonly": false,
+					"placeholder": "$Resources.Strings.NumberInput_fce5iz7_placeholder",
+					"labelPosition": "above",
+					"tooltip": "$Resources.Strings.NumberInput_fce5iz7_tooltip"
+				},
+				"parentName": "SideAreaProfileContainer",
+				"propertyName": "items",
 				"index": 3
+			},
+			{
+				"operation": "insert",
+				"name": "NumberInput_cybw0da",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 5,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.NumberInput",
+					"label": "$Resources.Strings.PDS_SQUTicketPrice_dr7p5tb",
+					"control": "$PDS_SQUTicketPrice_dr7p5tb",
+					"readonly": true,
+					"placeholder": "",
+					"labelPosition": "above",
+					"tooltip": "$Resources.Strings.NumberInput_cybw0da_tooltip",
+					"visible": false
+				},
+				"parentName": "SideAreaProfileContainer",
+				"propertyName": "items",
+				"index": 4
+			},
+			{
+				"operation": "insert",
+				"name": "CaptainProfileContainer",
+				"values": {
+					"type": "crt.GridContainer",
+					"columns": [
+						"minmax(64px, 1fr)"
+					],
+					"rows": "minmax(max-content, 32px)",
+					"gap": {
+						"columnGap": "large",
+						"rowGap": "none"
+					},
+					"items": [],
+					"fitContent": true,
+					"visible": "$PDS_SQUCaptain_nwjuclw | crt.ToBoolean",
+					"color": "primary",
+					"borderRadius": "medium",
+					"padding": {
+						"top": "medium",
+						"right": "large",
+						"bottom": "medium",
+						"left": "large"
+					},
+					"alignItems": "stretch"
+				},
+				"parentName": "SideContainer",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "CaptainProfileCaption",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 1,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.Label",
+					"caption": "$Resources.Strings.CaptainProfileCaption_caption",
+					"labelType": "caption",
+					"labelThickness": "semibold",
+					"labelEllipsis": false,
+					"labelColor": "auto",
+					"labelBackgroundColor": "transparent",
+					"labelTextAlign": "start",
+					"headingLevel": "h3",
+					"visible": true
+				},
+				"parentName": "CaptainProfileContainer",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "CaptainProfileName",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 2,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.Label",
+					"caption": "$PDS_SQUCaptain_nwjuclw | crt.ToObjectProp:'displayValue'",
+					"labelType": "headline-3",
+					"labelThickness": "default",
+					"labelEllipsis": true,
+					"labelColor": "auto",
+					"labelBackgroundColor": "transparent",
+					"labelTextAlign": "start",
+					"headingLevel": "label",
+					"visible": true
+				},
+				"parentName": "CaptainProfileContainer",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "CaptainJobTitle",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 3,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.Input",
+					"label": "$Resources.Strings.CaptainJobTitle_label",
+					"control": "$PDS_SQUCaptainJobTitle_r4k2m",
+					"readonly": true,
+					"labelPosition": "above",
+					"visible": true
+				},
+				"parentName": "CaptainProfileContainer",
+				"propertyName": "items",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "CaptainMobilePhone",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 4,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.PhoneInput",
+					"label": "$Resources.Strings.CaptainMobilePhone_label",
+					"control": "$PDS_SQUCaptainMobile_r4k2m",
+					"readonly": true,
+					"labelPosition": "above",
+					"visible": true
+				},
+				"parentName": "CaptainProfileContainer",
+				"propertyName": "items",
+				"index": 3
+			},
+			{
+				"operation": "insert",
+				"name": "EmailInput_CapsEmail",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 5,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.EmailInput",
+					"label": "$Resources.Strings.PDS_SQUCaptainEmail_fyn3ocm",
+					"control": "$PDS_SQUCaptainEmail_fyn3ocm",
+					"labelPosition": "above",
+					"placeholder": "",
+					"tooltip": "",
+					"needHandleSave": false,
+					"caption": "#ResourceString(EmailInput_CapsEmail_caption)#",
+					"readonly": true,
+					"visible": true
+				},
+				"parentName": "CaptainProfileContainer",
+				"propertyName": "items",
+				"index": 4
+			},
+			{
+				"operation": "insert",
+				"name": "ManagerProfileContainer",
+				"values": {
+					"type": "crt.GridContainer",
+					"columns": [
+						"minmax(64px, 1fr)"
+					],
+					"rows": "minmax(max-content, 32px)",
+					"gap": {
+						"columnGap": "large",
+						"rowGap": "none"
+					},
+					"items": [],
+					"fitContent": true,
+					"visible": "$PDS_SQUManager_f0lt5wl | crt.ToBoolean",
+					"color": "primary",
+					"borderRadius": "medium",
+					"padding": {
+						"top": "medium",
+						"right": "large",
+						"bottom": "medium",
+						"left": "large"
+					},
+					"alignItems": "stretch"
+				},
+				"parentName": "SideContainer",
+				"propertyName": "items",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "ManagerProfileCaption",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 1,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.Label",
+					"caption": "$Resources.Strings.ManagerProfileCaption_caption",
+					"labelType": "caption",
+					"labelThickness": "semibold",
+					"labelEllipsis": false,
+					"labelColor": "auto",
+					"labelBackgroundColor": "transparent",
+					"labelTextAlign": "start",
+					"headingLevel": "h3",
+					"visible": true
+				},
+				"parentName": "ManagerProfileContainer",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "ManagerProfileName",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 2,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.Label",
+					"caption": "$PDS_SQUManager_f0lt5wl | crt.ToObjectProp:'displayValue'",
+					"labelType": "headline-3",
+					"labelThickness": "default",
+					"labelEllipsis": true,
+					"labelColor": "auto",
+					"labelBackgroundColor": "transparent",
+					"labelTextAlign": "start",
+					"headingLevel": "label",
+					"visible": true
+				},
+				"parentName": "ManagerProfileContainer",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "ManagerJobTitle",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 3,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.Input",
+					"label": "$Resources.Strings.ManagerJobTitle_label",
+					"control": "$PDS_SQUManagerJobTitle_p8w3n",
+					"readonly": true,
+					"labelPosition": "above",
+					"visible": true
+				},
+				"parentName": "ManagerProfileContainer",
+				"propertyName": "items",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "ManagerMobilePhone",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 4,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.PhoneInput",
+					"label": "$Resources.Strings.ManagerMobilePhone_label",
+					"control": "$PDS_SQUManagerMobile_p8w3n",
+					"readonly": true,
+					"labelPosition": "above",
+					"visible": true
+				},
+				"parentName": "ManagerProfileContainer",
+				"propertyName": "items",
+				"index": 3
+			},
+			{
+				"operation": "insert",
+				"name": "ManagerEmail",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 5,
+						"colSpan": 1,
+						"rowSpan": 1
+					},
+					"type": "crt.EmailInput",
+					"label": "$Resources.Strings.ManagerEmail_label",
+					"control": "$PDS_SQUManagerEmail_p8w3n",
+					"readonly": true,
+					"labelPosition": "above",
+					"visible": true
+				},
+				"parentName": "ManagerProfileContainer",
+				"propertyName": "items",
+				"index": 4
+			},
+			{
+				"operation": "insert",
+				"name": "YachtMetricsContainer",
+				"values": {
+					"type": "crt.GridContainer",
+					"columns": [
+						"minmax(32px, 1fr)",
+						"minmax(32px, 1fr)",
+						"minmax(32px, 1fr)"
+					],
+					"rows": "minmax(max-content, 32px)",
+					"gap": {
+						"columnGap": "medium",
+						"rowGap": "medium"
+					},
+					"items": [],
+					"fitContent": true,
+					"visible": true,
+					"alignItems": "stretch",
+					"color": "transparent",
+					"borderRadius": "none",
+					"padding": {
+						"top": "none",
+						"right": "none",
+						"bottom": "small",
+						"left": "none"
+					}
+				},
+				"parentName": "GeneralInfoTab",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "IndicatorWidget_RentalCount",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"row": 1,
+						"colSpan": 1,
+						"rowSpan": 3
+					},
+					"type": "crt.IndicatorWidget",
+					"config": {
+						"title": "#ResourceString(IndicatorWidget_RentalCount_title)#",
+						"data": {
+							"providing": {
+								"attribute": "IndicatorWidget_RentalCount_Data",
+								"schemaName": "SQUYachtRental",
+								"filters": {
+									"filter": {
+										"items": {},
+										"logicalOperation": 0,
+										"isEnabled": true,
+										"filterType": 6,
+										"rootSchemaName": "SQUYachtRental"
+									},
+									"filterAttributes": []
+								},
+								"aggregation": {
+									"column": {
+										"orderDirection": 0,
+										"orderPosition": -1,
+										"isVisible": true,
+										"expression": {
+											"expressionType": 1,
+											"functionType": 2,
+											"aggregationType": 1,
+											"aggregationEvalType": 2,
+											"functionArgument": {
+												"expressionType": 0,
+												"columnPath": "Id"
+											}
+										}
+									}
+								},
+								"dependencies": [
+									{
+										"attributePath": "SQUParentYacht",
+										"relationPath": "PDS.Id"
+									}
+								]
+							},
+							"formatting": {
+								"type": "number",
+								"decimalSeparator": ".",
+								"decimalPrecision": 0,
+								"thousandSeparator": ","
+							}
+						},
+						"text": {
+							"template": "#ResourceString(IndicatorWidget_RentalCount_template)#",
+							"metricMacros": "{0}",
+							"fontSizeMode": "medium",
+							"labelPosition": "above-under"
+						},
+						"layout": {
+							"color": "steel-blue",
+							"icon": {
+								"iconName": "calendar-icon"
+							}
+						},
+						"theme": "without-fill"
+					},
+					"visible": true
+				},
+				"parentName": "YachtMetricsContainer",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "IndicatorWidget_RentalRevenue",
+				"values": {
+					"layoutConfig": {
+						"column": 2,
+						"row": 1,
+						"colSpan": 1,
+						"rowSpan": 3
+					},
+					"type": "crt.IndicatorWidget",
+					"config": {
+						"title": "#ResourceString(IndicatorWidget_RentalRevenue_title)#",
+						"data": {
+							"providing": {
+								"attribute": "IndicatorWidget_RentalRevenue_Data",
+								"schemaName": "SQUYachtRental",
+								"filters": {
+									"filter": {
+										"items": {},
+										"logicalOperation": 0,
+										"isEnabled": true,
+										"filterType": 6,
+										"rootSchemaName": "SQUYachtRental"
+									},
+									"filterAttributes": []
+								},
+								"aggregation": {
+									"column": {
+										"orderDirection": 0,
+										"orderPosition": -1,
+										"isVisible": true,
+										"expression": {
+											"expressionType": 1,
+											"functionType": 2,
+											"aggregationType": 2,
+											"aggregationEvalType": 1,
+											"functionArgument": {
+												"expressionType": 0,
+												"columnPath": "SQURentalAmount"
+											}
+										}
+									}
+								},
+								"dependencies": [
+									{
+										"attributePath": "SQUParentYacht",
+										"relationPath": "PDS.Id"
+									}
+								]
+							},
+							"formatting": {
+								"type": "number",
+								"decimalSeparator": ".",
+								"decimalPrecision": 0,
+								"thousandSeparator": ","
+							}
+						},
+						"text": {
+							"template": "#ResourceString(IndicatorWidget_RentalRevenue_template)#",
+							"metricMacros": "{0}",
+							"fontSizeMode": "medium",
+							"labelPosition": "above-under"
+						},
+						"layout": {
+							"color": "green",
+							"icon": {
+								"iconName": "coins-icon"
+							}
+						},
+						"theme": "without-fill"
+					},
+					"visible": true
+				},
+				"parentName": "YachtMetricsContainer",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "IndicatorWidget_RentalAverage",
+				"values": {
+					"layoutConfig": {
+						"column": 3,
+						"row": 1,
+						"colSpan": 1,
+						"rowSpan": 3
+					},
+					"type": "crt.IndicatorWidget",
+					"config": {
+						"title": "#ResourceString(IndicatorWidget_RentalAverage_title)#",
+						"data": {
+							"providing": {
+								"attribute": "IndicatorWidget_RentalAverage_Data",
+								"schemaName": "SQUYachtRental",
+								"filters": {
+									"filter": {
+										"items": {},
+										"logicalOperation": 0,
+										"isEnabled": true,
+										"filterType": 6,
+										"rootSchemaName": "SQUYachtRental"
+									},
+									"filterAttributes": []
+								},
+								"aggregation": {
+									"column": {
+										"orderDirection": 0,
+										"orderPosition": -1,
+										"isVisible": true,
+										"expression": {
+											"expressionType": 1,
+											"functionType": 2,
+											"aggregationType": 3,
+											"aggregationEvalType": 1,
+											"functionArgument": {
+												"expressionType": 0,
+												"columnPath": "SQURentalAmount"
+											}
+										}
+									}
+								},
+								"dependencies": [
+									{
+										"attributePath": "SQUParentYacht",
+										"relationPath": "PDS.Id"
+									}
+								]
+							},
+							"formatting": {
+								"type": "number",
+								"decimalSeparator": ".",
+								"decimalPrecision": 0,
+								"thousandSeparator": ","
+							}
+						},
+						"text": {
+							"template": "#ResourceString(IndicatorWidget_RentalAverage_template)#",
+							"metricMacros": "{0}",
+							"fontSizeMode": "medium",
+							"labelPosition": "above-under"
+						},
+						"layout": {
+							"color": "vivid-purple",
+							"icon": {
+								"iconName": "calculator-icon"
+							}
+						},
+						"theme": "without-fill"
+					},
+					"visible": true
+				},
+				"parentName": "YachtMetricsContainer",
+				"propertyName": "items",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "SpecificationsPanel",
+				"values": {
+					"type": "crt.ExpansionPanel",
+					"title": "#ResourceString(SpecificationsPanel_title)#",
+					"toggleType": "default",
+					"togglePosition": "before",
+					"expanded": true,
+					"labelColor": "auto",
+					"fullWidthHeader": false,
+					"titleWidth": 20,
+					"padding": {
+						"top": "small",
+						"right": "none",
+						"bottom": "small",
+						"left": "none"
+					},
+					"fitContent": true,
+					"visible": true,
+					"items": [],
+					"tools": []
+				},
+				"parentName": "GeneralInfoTab",
+				"propertyName": "items",
+				"index": 1
 			},
 			{
 				"operation": "insert",
@@ -241,53 +891,9 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 						"left": "none"
 					}
 				},
-				"parentName": "GeneralInfoTab",
+				"parentName": "SpecificationsPanel",
 				"propertyName": "items",
 				"index": 0
-			},
-			{
-				"operation": "insert",
-				"name": "NumberInput_sbnhkqt",
-				"values": {
-					"type": "crt.NumberInput",
-					"label": "$Resources.Strings.PDS_SQUCrewCount_7uoqbv6",
-					"control": "$PDS_SQUCrewCount_7uoqbv6",
-					"readonly": false,
-					"placeholder": "",
-					"labelPosition": "auto",
-					"tooltip": "",
-					"layoutConfig": {
-						"column": 1,
-						"colSpan": 1,
-						"row": 1,
-						"rowSpan": 1
-					}
-				},
-				"parentName": "GridContainer_3gse9md",
-				"propertyName": "items",
-				"index": 0
-			},
-			{
-				"operation": "insert",
-				"name": "NumberInput_dvemb50",
-				"values": {
-					"type": "crt.NumberInput",
-					"label": "$Resources.Strings.PDS_SQUPassengerCount_z06vlgj",
-					"control": "$PDS_SQUPassengerCount_z06vlgj",
-					"readonly": false,
-					"placeholder": "",
-					"labelPosition": "auto",
-					"tooltip": "",
-					"layoutConfig": {
-						"column": 2,
-						"colSpan": 1,
-						"row": 1,
-						"rowSpan": 1
-					}
-				},
-				"parentName": "GridContainer_3gse9md",
-				"propertyName": "items",
-				"index": 1
 			},
 			{
 				"operation": "insert",
@@ -295,66 +901,20 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 				"values": {
 					"layoutConfig": {
 						"column": 1,
+						"row": 1,
 						"colSpan": 1,
-						"row": 2,
 						"rowSpan": 1
 					},
 					"type": "crt.NumberInput",
 					"label": "$Resources.Strings.PDS_SQULength_i9qg1n8",
 					"control": "$PDS_SQULength_i9qg1n8",
 					"readonly": false,
-					"placeholder": "",
-					"labelPosition": "auto",
-					"tooltip": ""
+					"placeholder": "$Resources.Strings.NumberInput_e3nucrm_placeholder",
+					"labelPosition": "above",
+					"tooltip": "$Resources.Strings.NumberInput_e3nucrm_tooltip"
 				},
 				"parentName": "GridContainer_3gse9md",
 				"propertyName": "items",
-				"index": 2
-			},
-			{
-				"operation": "insert",
-				"name": "ComboBox_lm1a8ed",
-				"values": {
-					"layoutConfig": {
-						"column": 2,
-						"colSpan": 1,
-						"row": 2,
-						"rowSpan": 1
-					},
-					"type": "crt.ComboBox",
-					"label": "$Resources.Strings.PDS_SQUCaptain_nwjuclw",
-					"ariaLabel": "",
-					"isAddAllowed": true,
-					"showValueAsLink": true,
-					"labelPosition": "auto",
-					"controlActions": [],
-					"listActions": [],
-					"tooltip": "#ResourceString(ComboBox_lm1a8ed_tooltip)#",
-					"control": "$PDS_SQUCaptain_nwjuclw",
-					"visible": true,
-					"readonly": false,
-					"placeholder": "#ResourceString(ComboBox_lm1a8ed_placeholder)#",
-					"valueDetails": null
-				},
-				"parentName": "GridContainer_3gse9md",
-				"propertyName": "items",
-				"index": 3
-			},
-			{
-				"operation": "insert",
-				"name": "addRecord_wr9663k",
-				"values": {
-					"code": "addRecord",
-					"type": "crt.ComboboxSearchTextAction",
-					"icon": "combobox-add-new",
-					"caption": "#ResourceString(addRecord_wr9663k_caption)#",
-					"clicked": {
-						"request": "crt.CreateRecordFromLookupRequest",
-						"params": {}
-					}
-				},
-				"parentName": "ComboBox_lm1a8ed",
-				"propertyName": "listActions",
 				"index": 0
 			},
 			{
@@ -362,9 +922,9 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 				"name": "ComboBox_cloe3pm",
 				"values": {
 					"layoutConfig": {
-						"column": 1,
+						"column": 2,
+						"row": 1,
 						"colSpan": 1,
-						"row": 3,
 						"rowSpan": 1
 					},
 					"type": "crt.ComboBox",
@@ -372,7 +932,7 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					"ariaLabel": "",
 					"isAddAllowed": true,
 					"showValueAsLink": true,
-					"labelPosition": "auto",
+					"labelPosition": "above",
 					"controlActions": [],
 					"listActions": [],
 					"tooltip": "",
@@ -384,7 +944,7 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 				},
 				"parentName": "GridContainer_3gse9md",
 				"propertyName": "items",
-				"index": 4
+				"index": 1
 			},
 			{
 				"operation": "insert",
@@ -405,71 +965,175 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "insert",
-				"name": "EmailInput_CapsEmail",
+				"name": "NumberInput_sbnhkqt",
 				"values": {
+					"type": "crt.NumberInput",
+					"label": "$Resources.Strings.PDS_SQUCrewCount_7uoqbv6",
+					"control": "$PDS_SQUCrewCount_7uoqbv6",
+					"readonly": false,
+					"placeholder": "$Resources.Strings.NumberInput_sbnhkqt_placeholder",
+					"labelPosition": "above",
+					"tooltip": "$Resources.Strings.NumberInput_sbnhkqt_tooltip",
 					"layoutConfig": {
-						"column": 2,
+						"column": 1,
+						"row": 2,
 						"colSpan": 1,
-						"row": 3,
 						"rowSpan": 1
-					},
-					"type": "crt.EmailInput",
-					"label": "$Resources.Strings.PDS_SQUCaptainEmail_fyn3ocm",
-					"control": "$PDS_SQUCaptainEmail_fyn3ocm",
-					"labelPosition": "auto",
-					"placeholder": "",
-					"tooltip": "",
-					"needHandleSave": false,
-					"caption": "#ResourceString(EmailInput_CapsEmail_caption)#",
-					"readonly": true
+					}
 				},
 				"parentName": "GridContainer_3gse9md",
 				"propertyName": "items",
-				"index": 5
+				"index": 2
 			},
 			{
 				"operation": "insert",
-				"name": "ComboBox_h03944g",
+				"name": "NumberInput_dvemb50",
+				"values": {
+					"type": "crt.NumberInput",
+					"label": "$Resources.Strings.PDS_SQUPassengerCount_z06vlgj",
+					"control": "$PDS_SQUPassengerCount_z06vlgj",
+					"readonly": false,
+					"placeholder": "$Resources.Strings.NumberInput_dvemb50_placeholder",
+					"labelPosition": "above",
+					"tooltip": "$Resources.Strings.NumberInput_dvemb50_tooltip",
+					"layoutConfig": {
+						"column": 2,
+						"row": 2,
+						"colSpan": 1,
+						"rowSpan": 1
+					}
+				},
+				"parentName": "GridContainer_3gse9md",
+				"propertyName": "items",
+				"index": 3
+			},
+			{
+				"operation": "insert",
+				"name": "MultiSelect_Categories",
+				"values": {
+					"type": "crt.MultiSelect",
+					"label": "#ResourceString(MultiSelect_Categories_label)#",
+					"recordId": "$Id",
+					"recordRelationColumnName": "SQUYacht",
+					"selectSchemaName": "SQUCategoryInYacht",
+					"selectColumnName": "SQUCategory",
+					"visible": true,
+					"labelPosition": "above",
+					"placeholder": "",
+					"tooltip": "",
+					"required": false,
+					"layoutConfig": {
+						"column": 1,
+						"row": 3,
+						"colSpan": 2,
+						"rowSpan": 1
+					}
+				},
+				"parentName": "GridContainer_3gse9md",
+				"propertyName": "items",
+				"index": 4
+			},
+			{
+				"operation": "insert",
+				"name": "PeoplePanel",
+				"values": {
+					"type": "crt.ExpansionPanel",
+					"title": "#ResourceString(PeoplePanel_title)#",
+					"toggleType": "default",
+					"togglePosition": "before",
+					"expanded": true,
+					"labelColor": "auto",
+					"fullWidthHeader": false,
+					"titleWidth": 20,
+					"padding": {
+						"top": "small",
+						"right": "none",
+						"bottom": "small",
+						"left": "none"
+					},
+					"fitContent": true,
+					"visible": true,
+					"items": [],
+					"tools": []
+				},
+				"parentName": "GeneralInfoTab",
+				"propertyName": "items",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "PeopleGridContainer",
+				"values": {
+					"type": "crt.GridContainer",
+					"columns": [
+						"minmax(32px, 1fr)",
+						"minmax(32px, 1fr)"
+					],
+					"rows": "minmax(max-content, 32px)",
+					"gap": {
+						"columnGap": "large",
+						"rowGap": "none"
+					},
+					"items": [],
+					"fitContent": true,
+					"visible": true,
+					"alignItems": "stretch",
+					"color": "transparent",
+					"borderRadius": "none",
+					"padding": {
+						"top": "none",
+						"right": "none",
+						"bottom": "none",
+						"left": "none"
+					}
+				},
+				"parentName": "PeoplePanel",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "ComboBox_lm1a8ed",
 				"values": {
 					"layoutConfig": {
 						"column": 1,
+						"row": 1,
 						"colSpan": 1,
-						"row": 4,
 						"rowSpan": 1
 					},
 					"type": "crt.ComboBox",
-					"label": "$Resources.Strings.PDS_SQUStatus_ztu4clj",
+					"label": "$Resources.Strings.PDS_SQUCaptain_nwjuclw",
 					"ariaLabel": "",
 					"isAddAllowed": true,
 					"showValueAsLink": true,
-					"labelPosition": "auto",
+					"labelPosition": "above",
 					"controlActions": [],
 					"listActions": [],
-					"tooltip": "",
-					"control": "$PDS_SQUStatus_ztu4clj",
+					"tooltip": "#ResourceString(ComboBox_lm1a8ed_tooltip)#",
+					"control": "$PDS_SQUCaptain_nwjuclw",
 					"visible": true,
 					"readonly": false,
-					"placeholder": "",
+					"placeholder": "#ResourceString(ComboBox_lm1a8ed_placeholder)#",
 					"valueDetails": null
 				},
-				"parentName": "GridContainer_3gse9md",
+				"parentName": "PeopleGridContainer",
 				"propertyName": "items",
-				"index": 6
+				"index": 0
 			},
 			{
 				"operation": "insert",
-				"name": "addRecord_bvjy4ay",
+				"name": "addRecord_wr9663k",
 				"values": {
 					"code": "addRecord",
 					"type": "crt.ComboboxSearchTextAction",
 					"icon": "combobox-add-new",
-					"caption": "#ResourceString(addRecord_bvjy4ay_caption)#",
+					"caption": "#ResourceString(addRecord_wr9663k_caption)#",
 					"clicked": {
 						"request": "crt.CreateRecordFromLookupRequest",
 						"params": {}
 					}
 				},
-				"parentName": "ComboBox_h03944g",
+				"parentName": "ComboBox_lm1a8ed",
 				"propertyName": "listActions",
 				"index": 0
 			},
@@ -479,8 +1143,8 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 				"values": {
 					"layoutConfig": {
 						"column": 2,
+						"row": 1,
 						"colSpan": 1,
-						"row": 4,
 						"rowSpan": 1
 					},
 					"type": "crt.ComboBox",
@@ -488,19 +1152,19 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					"ariaLabel": "",
 					"isAddAllowed": true,
 					"showValueAsLink": true,
-					"labelPosition": "auto",
+					"labelPosition": "above",
 					"controlActions": [],
 					"listActions": [],
-					"tooltip": "",
+					"tooltip": "$Resources.Strings.ComboBox_m87ghwk_tooltip",
 					"control": "$PDS_SQUManager_f0lt5wl",
 					"visible": true,
 					"readonly": false,
-					"placeholder": "",
+					"placeholder": "$Resources.Strings.ComboBox_m87ghwk_placeholder",
 					"valueDetails": null
 				},
-				"parentName": "GridContainer_3gse9md",
+				"parentName": "PeopleGridContainer",
 				"propertyName": "items",
-				"index": 7
+				"index": 1
 			},
 			{
 				"operation": "insert",
@@ -521,71 +1185,111 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "insert",
+				"name": "NotesPanel",
+				"values": {
+					"type": "crt.ExpansionPanel",
+					"title": "#ResourceString(NotesPanel_title)#",
+					"toggleType": "default",
+					"togglePosition": "before",
+					"expanded": true,
+					"labelColor": "auto",
+					"fullWidthHeader": false,
+					"titleWidth": 20,
+					"padding": {
+						"top": "small",
+						"right": "none",
+						"bottom": "small",
+						"left": "none"
+					},
+					"fitContent": true,
+					"visible": true,
+					"items": [],
+					"tools": []
+				},
+				"parentName": "GeneralInfoTab",
+				"propertyName": "items",
+				"index": 3
+			},
+			{
+				"operation": "insert",
+				"name": "NotesGridContainer",
+				"values": {
+					"type": "crt.GridContainer",
+					"columns": [
+						"minmax(32px, 1fr)",
+						"minmax(32px, 1fr)"
+					],
+					"rows": "minmax(max-content, 32px)",
+					"gap": {
+						"columnGap": "large",
+						"rowGap": "none"
+					},
+					"items": [],
+					"fitContent": true,
+					"visible": true,
+					"alignItems": "stretch",
+					"color": "transparent",
+					"borderRadius": "none",
+					"padding": {
+						"top": "none",
+						"right": "none",
+						"bottom": "none",
+						"left": "none"
+					}
+				},
+				"parentName": "NotesPanel",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
 				"name": "Input_b522xns",
 				"values": {
 					"layoutConfig": {
 						"column": 1,
+						"row": 1,
 						"colSpan": 2,
-						"row": 5,
 						"rowSpan": 1
 					},
 					"type": "crt.Input",
 					"label": "$Resources.Strings.PDS_SQUComment_vz6w3zw",
 					"control": "$PDS_SQUComment_vz6w3zw",
-					"placeholder": "",
+					"placeholder": "$Resources.Strings.Input_b522xns_placeholder",
 					"tooltip": "",
 					"readonly": false,
 					"multiline": true,
-					"labelPosition": "auto",
+					"labelPosition": "above",
 					"visible": true
 				},
-				"parentName": "GridContainer_3gse9md",
+				"parentName": "NotesGridContainer",
 				"propertyName": "items",
-				"index": 8
+				"index": 0
 			},
 			{
 				"operation": "insert",
-				"name": "MultiSelect_Categories",
+				"name": "RentalsAnalyticsContainer",
 				"values": {
-					"type": "crt.MultiSelect",
-					"label": "#ResourceString(MultiSelect_Categories_label)#",
-					"recordId": "$Id",
-					"recordRelationColumnName": "SQUYacht",
-					"selectSchemaName": "SQUCategoryInYacht",
-					"selectColumnName": "SQUCategory",
+					"type": "crt.GridContainer",
+					"columns": [
+						"minmax(32px, 1fr)"
+					],
+					"rows": "minmax(max-content, 32px)",
+					"gap": {
+						"columnGap": "large",
+						"rowGap": "medium"
+					},
+					"items": [],
+					"fitContent": true,
 					"visible": true,
-					"labelPosition": "auto",
-					"placeholder": "",
-					"tooltip": "",
-					"required": false
-				},
-				"parentName": "GeneralInfoTab",
-				"propertyName": "items",
-				"index": 1
-			},
-			{
-				"operation": "insert",
-				"name": "TabContainer_apw828z",
-				"values": {
-					"type": "crt.TabContainer",
-					"items": [],
-					"caption": "#ResourceString(TabContainer_apw828z_caption)#",
-					"iconPosition": "only-text",
-					"visible": true
-				},
-				"parentName": "Tabs",
-				"propertyName": "items",
-				"index": 1
-			},
-			{
-				"operation": "insert",
-				"name": "FlexContainer_d6ygey0",
-				"values": {
-					"type": "crt.FlexContainer",
-					"direction": "row",
-					"wrap": "wrap",
-					"items": [],
-					"fitContent": true
+					"alignItems": "stretch",
+					"color": "transparent",
+					"borderRadius": "none",
+					"padding": {
+						"top": "none",
+						"right": "none",
+						"bottom": "small",
+						"left": "none"
+					}
 				},
 				"parentName": "TabContainer_apw828z",
 				"propertyName": "items",
@@ -593,59 +1297,152 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "insert",
-				"name": "Button_AddRental",
+				"name": "RentalRevenueChart",
 				"values": {
-					"type": "crt.Button",
-					"caption": "#ResourceString(Button_AddRental_caption)#",
-					"color": "outline",
-					"disabled": false,
-					"size": "large",
-					"iconPosition": "left-icon",
-					"visible": true,
-					"icon": "add-button-icon",
-					"clicked": {
-						"request": "crt.CreateRecordRequest",
-						"params": {
-							"entityName": "SQUYachtRental",
-							"defaultValues": [
-								{
-									"attributeName": "SQUParentYacht",
-									"value": "$Id"
+					"layoutConfig": {
+						"column": 1,
+						"row": 1,
+						"colSpan": 1,
+						"rowSpan": 7
+					},
+					"type": "crt.ChartWidget",
+					"config": {
+						"title": "#ResourceString(RentalRevenueChart_title)#",
+						"color": "dark-blue",
+						"theme": "without-fill",
+						"seriesOrder": {
+							"type": "by-grouping-value",
+							"direction": 1
+						},
+						"series": [
+							{
+								"type": "bar",
+								"color": "steel-blue",
+								"label": "#ResourceString(RentalRevenueChart_series_0)#",
+								"legend": {
+									"enabled": false
+								},
+								"dataLabel": {
+									"display": true
+								},
+								"data": {
+									"providing": {
+										"attribute": "RentalRevenueChart_SeriesData_k7m2qx9",
+										"schemaName": "SQUYachtRental",
+										"filters": {
+											"filter": {
+												"items": {},
+												"logicalOperation": 0,
+												"isEnabled": true,
+												"filterType": 6,
+												"rootSchemaName": "SQUYachtRental"
+											},
+											"filterAttributes": []
+										},
+										"aggregation": {
+											"column": {
+												"orderDirection": 0,
+												"orderPosition": -1,
+												"isVisible": true,
+												"expression": {
+													"expressionType": 1,
+													"functionType": 2,
+													"aggregationType": 2,
+													"aggregationEvalType": 1,
+													"functionArgument": {
+														"expressionType": 0,
+														"columnPath": "SQURentalAmount"
+													}
+												}
+											}
+										},
+										"grouping": {
+											"type": "by-date-part",
+											"column": [
+												{
+													"orderDirection": 0,
+													"orderPosition": -1,
+													"isVisible": true,
+													"expression": {
+														"expressionType": 1,
+														"functionType": 3,
+														"datePartType": 3,
+														"functionArgument": {
+															"expressionType": 0,
+															"columnPath": "SQURentalStart"
+														}
+													}
+												},
+												{
+													"orderDirection": 0,
+													"orderPosition": -1,
+													"isVisible": true,
+													"expression": {
+														"expressionType": 1,
+														"functionType": 3,
+														"datePartType": 4,
+														"functionArgument": {
+															"expressionType": 0,
+															"columnPath": "SQURentalStart"
+														}
+													}
+												}
+											]
+										},
+										"rowCount": 50,
+										"dependencies": [
+											{
+												"attributePath": "SQUParentYacht",
+												"relationPath": "PDS.Id"
+											}
+										]
+									}
 								}
-							]
+							}
+						],
+						"scales": {
+							"xAxis": {
+								"formatting": {
+									"type": "string"
+								}
+							},
+							"yAxis": {
+								"formatting": {
+									"type": "number"
+								}
+							}
 						}
 					},
-					"clickMode": "default"
+					"visible": true
 				},
-				"parentName": "FlexContainer_d6ygey0",
+				"parentName": "RentalsAnalyticsContainer",
 				"propertyName": "items",
 				"index": 0
 			},
 			{
 				"operation": "insert",
-				"name": "Button_Add3Rentals",
+				"name": "RentalsPanel",
 				"values": {
-					"type": "crt.Button",
-					"caption": "#ResourceString(Button_Add3Rentals_caption)#",
-					"color": "outline",
-					"disabled": false,
-					"size": "large",
-					"iconPosition": "left-icon",
-					"visible": true,
-					"icon": "add-button-icon",
-					"clicked": {
-						"request": "crt.RunBusinessProcessRequest",
-						"params": {
-							"processName": "SQUYachtRental3Inserts",
-							"processRunType": "ForTheSelectedPage",
-							"saveAtProcessStart": true,
-							"showNotification": true,
-							"recordIdProcessParameterName": "YachtId"
-						}
+					"type": "crt.ExpansionPanel",
+					"title": "#ResourceString(RentalsPanel_title)#",
+					"toggleType": "default",
+					"togglePosition": "before",
+					"expanded": true,
+					"labelColor": "auto",
+					"fullWidthHeader": true,
+					"titleWidth": 20,
+					"padding": {
+						"top": "small",
+						"right": "none",
+						"bottom": "small",
+						"left": "none"
 					},
-					"clickMode": "default"
+					"fitContent": true,
+					"visible": true,
+					"items": [],
+					"tools": []
 				},
-				"parentName": "FlexContainer_d6ygey0",
+				"parentName": "TabContainer_apw828z",
 				"propertyName": "items",
 				"index": 1
 			},
@@ -662,7 +1459,7 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					],
 					"gap": {
 						"columnGap": "large",
-						"rowGap": null
+						"rowGap": "none"
 					},
 					"visible": true,
 					"padding": {
@@ -675,9 +1472,9 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					"borderRadius": "none",
 					"alignItems": "stretch"
 				},
-				"parentName": "TabContainer_apw828z",
+				"parentName": "RentalsPanel",
 				"propertyName": "items",
-				"index": 1
+				"index": 0
 			},
 			{
 				"operation": "insert",
@@ -758,6 +1555,210 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 				"parentName": "GridContainer_jxo66i7",
 				"propertyName": "items",
 				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "RentalsToolsContainer",
+				"values": {
+					"type": "crt.GridContainer",
+					"rows": "minmax(max-content, 24px)",
+					"columns": [
+						"minmax(32px, 1fr)"
+					],
+					"gap": {
+						"columnGap": "large",
+						"rowGap": "none"
+					},
+					"color": "transparent",
+					"items": []
+				},
+				"parentName": "RentalsPanel",
+				"propertyName": "tools",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "RentalsToolsRow",
+				"values": {
+					"type": "crt.FlexContainer",
+					"direction": "row",
+					"alignItems": "center",
+					"gap": "none",
+					"items": [],
+					"layoutConfig": {
+						"column": 1,
+						"row": 1,
+						"colSpan": 1,
+						"rowSpan": 1
+					}
+				},
+				"parentName": "RentalsToolsContainer",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "Button_AddRental",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(Button_AddRental_caption)#",
+					"color": "default",
+					"disabled": false,
+					"size": "large",
+					"iconPosition": "only-icon",
+					"visible": true,
+					"icon": "add-button-icon",
+					"clicked": {
+						"request": "crt.CreateRecordRequest",
+						"params": {
+							"entityName": "SQUYachtRental",
+							"defaultValues": [
+								{
+									"attributeName": "SQUParentYacht",
+									"value": "$Id"
+								}
+							]
+						}
+					},
+					"clickMode": "default"
+				},
+				"parentName": "RentalsToolsRow",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "RentalsRefreshButton",
+				"values": {
+					"type": "crt.Button",
+					"caption": "$Resources.Strings.RentalsRefreshButton_caption",
+					"icon": "reload-icon",
+					"iconPosition": "only-icon",
+					"color": "default",
+					"clicked": {
+						"request": "crt.LoadDataRequest",
+						"params": {
+							"config": {
+								"loadType": "reload"
+							},
+							"dataSourceName": "DataGrid_1c0ad6xDS"
+						}
+					},
+					"clickMode": "default",
+					"visible": true
+				},
+				"parentName": "RentalsToolsRow",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "RentalsSettingsButton",
+				"values": {
+					"type": "crt.Button",
+					"caption": "$Resources.Strings.RentalsSettingsButton_caption",
+					"icon": "actions-button-icon",
+					"iconPosition": "only-icon",
+					"color": "default",
+					"clickMode": "menu",
+					"menuItems": [],
+					"visible": true
+				},
+				"parentName": "RentalsToolsRow",
+				"propertyName": "items",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "MenuItem_Add3Rentals",
+				"values": {
+					"type": "crt.MenuItem",
+					"caption": "#ResourceString(Button_Add3Rentals_caption)#",
+					"icon": "add-button-icon",
+					"visible": true,
+					"clicked": {
+						"request": "crt.RunBusinessProcessRequest",
+						"params": {
+							"processName": "SQUYachtRental3Inserts",
+							"processRunType": "ForTheSelectedPage",
+							"saveAtProcessStart": true,
+							"showNotification": true,
+							"recordIdProcessParameterName": "YachtId"
+						}
+					}
+				},
+				"parentName": "RentalsSettingsButton",
+				"propertyName": "menuItems",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "RentalsExportMenuItem",
+				"values": {
+					"type": "crt.MenuItem",
+					"caption": "#ResourceString(RentalsExportMenuItem_caption)#",
+					"icon": "export-button-icon",
+					"visible": true,
+					"clicked": {
+						"request": "crt.ExportDataGridToExcelRequest",
+						"params": {
+							"viewName": "DataGrid_1c0ad6x"
+						}
+					}
+				},
+				"parentName": "RentalsSettingsButton",
+				"propertyName": "menuItems",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "RentalsImportMenuItem",
+				"values": {
+					"type": "crt.MenuItem",
+					"caption": "#ResourceString(RentalsImportMenuItem_caption)#",
+					"icon": "import-button-icon",
+					"visible": true,
+					"clicked": {
+						"request": "crt.ImportDataRequest",
+						"params": {
+							"entitySchemaName": "SQUYachtRental"
+						}
+					}
+				},
+				"parentName": "RentalsSettingsButton",
+				"propertyName": "menuItems",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "RentalsSearchFilter",
+				"values": {
+					"type": "crt.SearchFilter",
+					"iconOnly": true,
+					"placeholder": "#ResourceString(RentalsSearchFilter_placeholder)#",
+					"_filterOptions": {
+						"expose": [
+							{
+								"attribute": "RentalsSearchFilter_DataGrid_1c0ad6x",
+								"converters": [
+									{
+										"converter": "crt.SearchFilterAttributeConverter",
+										"args": [
+											"DataGrid_1c0ad6x"
+										]
+									}
+								]
+							}
+						],
+						"from": [
+							"RentalsSearchFilter_SearchValue",
+							"RentalsSearchFilter_FilteredColumnsGroups"
+						]
+					}
+				},
+				"parentName": "RentalsToolsRow",
+				"propertyName": "items",
+				"index": 3
 			}
 		]/**SCHEMA_VIEW_CONFIG_DIFF*/,
 		viewModelConfigDiff: /**SCHEMA_VIEW_MODEL_CONFIG_DIFF*/[
@@ -904,7 +1905,13 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 										"columnName": "SQURentalStart"
 									}
 								]
-							}
+							},
+							"filterAttributes": [
+								{
+									"name": "RentalsSearchFilter_DataGrid_1c0ad6x",
+									"loadOnChange": true
+								}
+							]
 						},
 						"viewModelConfig": {
 							"attributes": {
@@ -948,6 +1955,31 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					},
 					"MultiSelect_Categories_List_Items_Predefined_Filter": {
 						"value": null
+					},
+					"PDS_SQUCaptainJobTitle_r4k2m": {
+						"modelConfig": {
+							"path": "PDS.SQUCaptainJobTitle_r4k2m"
+						}
+					},
+					"PDS_SQUCaptainMobile_r4k2m": {
+						"modelConfig": {
+							"path": "PDS.SQUCaptainMobile_r4k2m"
+						}
+					},
+					"PDS_SQUManagerJobTitle_p8w3n": {
+						"modelConfig": {
+							"path": "PDS.SQUManagerJobTitle_p8w3n"
+						}
+					},
+					"PDS_SQUManagerMobile_p8w3n": {
+						"modelConfig": {
+							"path": "PDS.SQUManagerMobile_p8w3n"
+						}
+					},
+					"PDS_SQUManagerEmail_p8w3n": {
+						"modelConfig": {
+							"path": "PDS.SQUManagerEmail_p8w3n"
+						}
 					}
 				}
 			},
@@ -992,6 +2024,26 @@ define("SQUYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 							"attributes": {
 								"SQUCaptainEmail_fyn3ocm": {
 									"path": "SQUCaptain.Email",
+									"type": "ForwardReference"
+								},
+								"SQUCaptainJobTitle_r4k2m": {
+									"path": "SQUCaptain.JobTitle",
+									"type": "ForwardReference"
+								},
+								"SQUCaptainMobile_r4k2m": {
+									"path": "SQUCaptain.MobilePhone",
+									"type": "ForwardReference"
+								},
+								"SQUManagerJobTitle_p8w3n": {
+									"path": "SQUManager.JobTitle",
+									"type": "ForwardReference"
+								},
+								"SQUManagerMobile_p8w3n": {
+									"path": "SQUManager.MobilePhone",
+									"type": "ForwardReference"
+								},
+								"SQUManagerEmail_p8w3n": {
+									"path": "SQUManager.Email",
 									"type": "ForwardReference"
 								}
 							}

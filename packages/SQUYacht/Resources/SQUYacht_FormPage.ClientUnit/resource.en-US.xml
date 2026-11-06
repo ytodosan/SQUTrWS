@@ -7,15 +7,52 @@
 			<Item Name="LocalizableStrings.Button_Add3Rentals_caption.Value" Value="Add 3 rentals" />
 			<Item Name="LocalizableStrings.Button_AddRental_caption.Value" Value="Add rental" />
 			<Item Name="LocalizableStrings.Button_PushMe_caption.Value" Value="Push me" />
+			<Item Name="LocalizableStrings.CaptainJobTitle_label.Value" Value="Job title" />
+			<Item Name="LocalizableStrings.CaptainMobilePhone_label.Value" Value="Mobile phone" />
+			<Item Name="LocalizableStrings.CaptainProfileCaption_caption.Value" Value="Captain" />
 			<Item Name="LocalizableStrings.ComboBox_lm1a8ed_placeholder.Value" Value="Select a contact" />
 			<Item Name="LocalizableStrings.ComboBox_lm1a8ed_tooltip.Value" Value="The captain of the vessel" />
+			<Item Name="LocalizableStrings.ComboBox_m87ghwk_placeholder.Value" Value="Select the yacht manager" />
+			<Item Name="LocalizableStrings.ComboBox_m87ghwk_tooltip.Value" Value="Person responsible for this yacht's charters and upkeep." />
 			<Item Name="LocalizableStrings.CrewCannotBeLess.Value" Value="A vessel should be manned by at least 3 sailors" />
 			<Item Name="LocalizableStrings.EmailInput_CapsEmail_caption.Value" Value="Email address" />
 			<Item Name="LocalizableStrings.EmailInput_CapsEmail_label.Value" Value="Email address" />
+			<Item Name="LocalizableStrings.IndicatorWidget_RentalAverage_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_RentalAverage_title.Value" Value="Average rental, USD" />
+			<Item Name="LocalizableStrings.IndicatorWidget_RentalCount_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_RentalCount_title.Value" Value="Rentals" />
+			<Item Name="LocalizableStrings.IndicatorWidget_RentalRevenue_template.Value" Value="{0}" />
+			<Item Name="LocalizableStrings.IndicatorWidget_RentalRevenue_title.Value" Value="Total revenue, USD" />
+			<Item Name="LocalizableStrings.Input_aebhmw9_tooltip.Value" Value="Read-only identifier of the yacht." />
+			<Item Name="LocalizableStrings.Input_b522xns_placeholder.Value" Value="Condition, onboard equipment, charter terms" />
+			<Item Name="LocalizableStrings.ManagerEmail_label.Value" Value="Email" />
+			<Item Name="LocalizableStrings.ManagerJobTitle_label.Value" Value="Job title" />
+			<Item Name="LocalizableStrings.ManagerMobilePhone_label.Value" Value="Mobile phone" />
+			<Item Name="LocalizableStrings.ManagerProfileCaption_caption.Value" Value="Yacht manager" />
 			<Item Name="LocalizableStrings.MenuItem_9y23nva_caption.Value" Value="Avg ticket price" />
 			<Item Name="LocalizableStrings.MenuItem_YachtService_caption.Value" Value="Call yacht service" />
 			<Item Name="LocalizableStrings.MultiSelect_Categories_label.Value" Value="Categories" />
+			<Item Name="LocalizableStrings.NotesPanel_title.Value" Value="Notes" />
+			<Item Name="LocalizableStrings.NumberInput_cybw0da_tooltip.Value" Value="Read-only. Visible only to the yacht manager." />
+			<Item Name="LocalizableStrings.NumberInput_dvemb50_placeholder.Value" Value="12" />
+			<Item Name="LocalizableStrings.NumberInput_dvemb50_tooltip.Value" Value="Maximum number of guests allowed on board." />
+			<Item Name="LocalizableStrings.NumberInput_e3nucrm_placeholder.Value" Value="65" />
+			<Item Name="LocalizableStrings.NumberInput_e3nucrm_tooltip.Value" Value="Overall length of the yacht, in feet." />
+			<Item Name="LocalizableStrings.NumberInput_fce5iz7_placeholder.Value" Value="1500" />
+			<Item Name="LocalizableStrings.NumberInput_fce5iz7_tooltip.Value" Value="Daily charter rate in US dollars. It can't be lower than the minimum price in system settings." />
+			<Item Name="LocalizableStrings.NumberInput_sbnhkqt_placeholder.Value" Value="4" />
+			<Item Name="LocalizableStrings.NumberInput_sbnhkqt_tooltip.Value" Value="Number of crew members needed to operate the yacht." />
+			<Item Name="LocalizableStrings.PeoplePanel_title.Value" Value="Crew &amp; management" />
 			<Item Name="LocalizableStrings.PriceCannotBeLess.Value" Value="Price is too low" />
+			<Item Name="LocalizableStrings.RentalRevenueChart_series_0.Value" Value="Revenue" />
+			<Item Name="LocalizableStrings.RentalRevenueChart_title.Value" Value="Revenue by month, USD" />
+			<Item Name="LocalizableStrings.RentalsExportMenuItem_caption.Value" Value="Export to Excel" />
+			<Item Name="LocalizableStrings.RentalsImportMenuItem_caption.Value" Value="Import data" />
+			<Item Name="LocalizableStrings.RentalsPanel_title.Value" Value="Rentals" />
+			<Item Name="LocalizableStrings.RentalsRefreshButton_caption.Value" Value="Refresh" />
+			<Item Name="LocalizableStrings.RentalsSearchFilter_placeholder.Value" Value="Search rentals" />
+			<Item Name="LocalizableStrings.RentalsSettingsButton_caption.Value" Value="More actions" />
+			<Item Name="LocalizableStrings.SpecificationsPanel_title.Value" Value="Specifications" />
 			<Item Name="LocalizableStrings.TabContainer_apw828z_caption.Value" Value="Rentals" />
 			<Item Name="LocalizableStrings.addRecord_4xttwz6_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_bvjy4ay_caption.Value" Value="Add new" />

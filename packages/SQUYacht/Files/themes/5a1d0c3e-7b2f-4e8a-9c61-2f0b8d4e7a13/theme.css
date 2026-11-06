@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;700&display=swap');
 
 .sultan-qaboos-university {
 	/* =====================================================================
@@ -6,44 +6,44 @@
 	 * The values below are the default Creatio palette; replace with yours.
 	 * ===================================================================== */
 
-	--crt-palette-primary-10: #f8f9fa;
-	--crt-palette-primary-25: #f1f5f8;
-	--crt-palette-primary-50: #e7eef4;
-	--crt-palette-primary-100: #d3e1ed;
-	--crt-palette-primary-200: #acc6de;
-	--crt-palette-primary-300: #84abce;
-	--crt-palette-primary-400: #5d91be;
-	--crt-palette-primary-500: #3277ae;
-	--crt-palette-primary-600: #196298;
-	--crt-palette-primary-700: #004e80;
-	--crt-palette-primary-800: #003b62;
-	--crt-palette-primary-900: #002846;
+	--crt-palette-primary-10: #f7f8fb;
+	--crt-palette-primary-25: #f0f3fa;
+	--crt-palette-primary-50: #e4eaf8;
+	--crt-palette-primary-100: #ccd9f3;
+	--crt-palette-primary-200: #9eb7e9;
+	--crt-palette-primary-300: #7294de;
+	--crt-palette-primary-400: #4871d1;
+	--crt-palette-primary-500: #1f4ac2;
+	--crt-palette-primary-600: #1239b0;
+	--crt-palette-primary-700: #06269f;
+	--crt-palette-primary-800: #020f8e;
+	--crt-palette-primary-900: #010073;
 
-	--crt-palette-secondary-10: #f6f7f8;
-	--crt-palette-secondary-25: #eef0f2;
-	--crt-palette-secondary-50: #e0e4e9;
-	--crt-palette-secondary-100: #c4ccd6;
-	--crt-palette-secondary-200: #8f9eb1;
-	--crt-palette-secondary-300: #5d728d;
-	--crt-palette-secondary-400: #2e4969;
-	--crt-palette-secondary-500: #002147;
-	--crt-palette-secondary-600: #001939;
-	--crt-palette-secondary-700: #00112b;
-	--crt-palette-secondary-800: #000a1e;
-	--crt-palette-secondary-900: #000412;
+	--crt-palette-secondary-10: #f8f9fa;
+	--crt-palette-secondary-25: #f1f6f9;
+	--crt-palette-secondary-50: #e7f1f5;
+	--crt-palette-secondary-100: #d3e6ef;
+	--crt-palette-secondary-200: #aad0e2;
+	--crt-palette-secondary-300: #80bbd5;
+	--crt-palette-secondary-400: #53a5c8;
+	--crt-palette-secondary-500: #008fba;
+	--crt-palette-secondary-600: #007599;
+	--crt-palette-secondary-700: #005c79;
+	--crt-palette-secondary-800: #00445b;
+	--crt-palette-secondary-900: #002e3f;
 
-	--crt-palette-accent-10: #fcfaf5;
-	--crt-palette-accent-25: #fbf7ee;
-	--crt-palette-accent-50: #f9f3e3;
-	--crt-palette-accent-100: #f5eace;
-	--crt-palette-accent-200: #edd9a8;
-	--crt-palette-accent-300: #e4c782;
-	--crt-palette-accent-400: #dab45a;
-	--crt-palette-accent-500: #d1a227;
-	--crt-palette-accent-600: #b47c1d;
-	--crt-palette-accent-700: #8f5d14;
-	--crt-palette-accent-800: #6a410c;
-	--crt-palette-accent-900: #462805;
+	--crt-palette-accent-10: #fbfaf8;
+	--crt-palette-accent-25: #fbf7f4;
+	--crt-palette-accent-50: #faf3ec;
+	--crt-palette-accent-100: #f9eadc;
+	--crt-palette-accent-200: #f6d9bc;
+	--crt-palette-accent-300: #f2c89c;
+	--crt-palette-accent-400: #eeb67a;
+	--crt-palette-accent-500: #e9a455;
+	--crt-palette-accent-600: #c3802e;
+	--crt-palette-accent-700: #9c5f00;
+	--crt-palette-accent-800: #714300;
+	--crt-palette-accent-900: #482900;
 
 	--crt-palette-neutral-10: #f9f9f9;
 	--crt-palette-neutral-25: #f4f4f4;
@@ -176,12 +176,12 @@
 
 	/* Text / Base */
 	--crt-color-text-body: var(--crt-color-base-dark);
-	--crt-color-text-heading: var(--crt-palette-secondary-500);
+	--crt-color-text-heading: var(--crt-palette-secondary-600);
 	--crt-color-text-muted: var(--crt-palette-neutral-600);
 	--crt-color-text-disabled: var(--crt-palette-neutral-500);
 	--crt-color-text-link: var(--crt-palette-primary-500);
 	--crt-color-text-link-hover: var(--crt-palette-primary-600);
-	--crt-color-text-action: var(--crt-palette-secondary-500);
+	--crt-color-text-action: var(--crt-palette-secondary-600);
 	--crt-color-text-action-hover: var(--crt-palette-primary-500);
 
 	/* Text / Role colors */
@@ -190,8 +190,8 @@
 	--crt-color-text-on-primary-subtle: var(--crt-palette-primary-900);
 	--crt-color-text-on-primary-soft: var(--crt-palette-primary-900);
 
-	--crt-color-text-secondary: var(--crt-palette-secondary-500);
-	--crt-color-text-on-secondary: var(--crt-color-base-light);
+	--crt-color-text-secondary: var(--crt-palette-secondary-600);
+	--crt-color-text-on-secondary: var(--crt-color-base-dark);
 	--crt-color-text-on-secondary-subtle: var(--crt-palette-secondary-900);
 	--crt-color-text-on-secondary-soft: var(--crt-palette-secondary-900);
 
@@ -253,8 +253,8 @@
 	 * adapted to altered typography metrics and overriding them breaks the layout.
 	 * ===================================================================== */
 
-	--crt-font-family-heading: 'PT Serif', sans-serif;
-	--crt-font-family-body: 'Roboto', sans-serif;
+	--crt-font-family-heading: 'IBM Plex Sans Arabic', sans-serif;
+	--crt-font-family-body: 'IBM Plex Sans Arabic', sans-serif;
 
 	/* Large */
 	--crt-large-1-font-family: var(--crt-font-family-heading);

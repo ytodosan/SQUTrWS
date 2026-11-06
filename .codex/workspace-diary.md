@@ -25,3 +25,17 @@ Decision: Added docs/STRATEGY.md (tests-first: failing unit tests before logic),
 Discovery: Debt found while surveying: no tests, YachtService Guid parse can throw + hard-coded Afloat GUID + demo GetExample endpoint, listener throws for validation, MaxPrice bindings not in DB, branding in app package, no GitHub CI, broken docs link in AGENTS.md.
 Files: docs/STRATEGY.md, docs/PACKAGE-RESPONSIBILITY-MATRIX.md, docs/TECHNICAL-DEBT.md, AGENTS.md
 Impact: Agents and colleagues have one place for workflow rules, package placement and the debt backlog.
+
+## 2026-11-06 - Yacht form page redesign (widgets, panels, profile islands)
+Context: User asked to modernize SQUYacht_FormPage ("looks like 2000s") with widgets.
+Decision: Full-body `update-page` (replace) on SQUTr built from the existing body; kept every element name referenced by handlers/business rule (NumberInput_cybw0da, PDS_SQUManager_f0lt5wl). Added 3 rental KPI tiles (count/sum/avg of SQUYachtRental via dependencies SQUParentYacht->PDS.Id), Specifications / Crew & management / Notes expansion panels, Captain + Manager read-only profile islands (forward refs to Contact JobTitle/MobilePhone/Email, visible via `| crt.ToBoolean`), revenue-by-month bar chart and an Expanded-list style Rentals panel (add/refresh/menu with export, import, "add 3 rentals" process/search). Status moved to the main profile island.
+Discovery: update-page on SQUTr wrote straight into this workspace's package files (Schemas/SQUYacht_FormPage, Resources/SQUYacht_FormPage.ClientUnit) - no 2fs needed despite the earlier "separate copy" note. Built-in browser hits SQUTr login; user prefers manual browser verification. crt.ContactCompactProfile needs CrtCustomer360App and binds a record Id, so related profiles were built from forward-reference fields instead.
+Files: packages/SQUYacht/Schemas/SQUYacht_FormPage/*, packages/SQUYacht/Resources/SQUYacht_FormPage.ClientUnit/resource.en-US.xml
+Impact: Page reference for future widget/panel work on this app; builder script pattern (keep original inserts, re-parent) avoids losing designer elements.
+
+## 2026-11-06 - SQU branding refreshed to Visual Brand v1.0 (2026)
+Context: SQU supplied new brand book "SQU Visual Brand v1.0 General.pdf" (25 pages, Arabic).
+Decision: Same theme id 5a1d0c3e-... rebuilt via build-theme (scratch workspace) + `clio update-theme --css-content-file`: primary SQU Dark Blue #1f4ac2, secondary SQU Light Blue #008fba, accent SQU Gold #e9a455; font IBM Plex Sans Arabic (brand's secondary/digital font; primary Effra CC is Adobe-only, Frutiger LT Arabic is logo-only). Logo + crest rendered from PDF p6 vectors (PyMuPDF, alpha); white-text variant per p8 rule; favicon = crest 64x64.
+Discovery: build-theme with workspace-directory requires .clio/workspaceSettings.json; theme folder in FSM is named by id, so do not build-theme into the real workspace. 2fs again deleted on-disk-only SQUYachtMaxPrice bindings - restored.
+Files: .branding/*, packages/SQUYacht/Files/themes/5a1d0c3e-7b2f-4e8a-9c61-2f0b8d4e7a13/theme.css, packages/SQUYacht/Data/*Logo*, SysImage_ShellBackground
+Impact: Brand palette other colors for later use: Purple #733380, Black #211f1f, Gold 2 #d1a22a, Building #ad9482, Sand #dec4a3, Green #1a701c, Red #7d2626.
