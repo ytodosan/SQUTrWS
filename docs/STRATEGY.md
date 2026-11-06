@@ -34,8 +34,39 @@ with branching) does need tests.
   so they run in a unit test. Entity listeners, web services and processes stay thin and call those classes.
 - **Never throw for expected business or validation outcomes.** Return error-as-value (e.g. `ErrorOr`) and let
   the thin entry point turn it into a UI message or HTTP response.
-- No hard-coded GUIDs, limits or currencies in code. Use named constants for lookup ids and **system settings**
-  for business values (like `SQUYachtMinPrice` / `SQUYachtMaxPrice`).
+- No hard-coded GUIDs, limits or currencies in code. Business values (like `SQUYachtMinPrice` /
+  `SQUYachtMaxPrice`) and lookup record ids both come from **system settings** (see the rule below).
+
+### Rule: record ids come from system settings, never from code
+
+Any record id your logic depends on (a status, a type, a default owner…) is read at run time from a system
+setting. A GUID literal ties the code to one environment's data: it breaks silently on any environment where
+the record has a different id, and nobody can change it without a code change and a recompile. A named
+constant has the same problem, so it doesn't count as a fix.
+
+When you need a record id in C# or in a page handler:
+
+1. **Create a system setting** of type *Lookup* that references the lookup's object, with the current record
+   as its default value. Code it `<Prefix><Object><Purpose>`, e.g. `SQUYachtAfloatStatus`.
+2. **Bind it to the owning package:** both `Data/SysSettings_<Code>` and `Data/SysSettingsValue_<Code>`.
+   Without these bindings the setting exists only on your environment and the next one gets nothing.
+3. **Read it in code:** `SysSettings.GetValue(userConnection, code, Guid.Empty)`, behind a small class that
+   takes the reader as a delegate or interface so it runs in a unit test (example: `YachtAfloatStatusProvider`
+   in `SQUYachtService`). Handle the empty value explicitly: return an error result, never use `Guid.Empty`
+   in a query.
+4. **Test** the resolver: the configured value is used, and an empty setting is handled.
+
+**Enforced by SonarQube rule `SQU-HardcodedId`** (`tools/sonar/Find-HardcodedIds.ps1`, wired through
+`sonar-project.properties`). Run it before you commit:
+
+```bash
+pwsh tools/sonar/Find-HardcodedIds.ps1 -FailOnIssues
+```
+
+It reports every GUID literal in package C# and page JavaScript, apart from generated code, package data and
+designer element ids (`"id"` / `"uId"` in page schemas). The only allowed exception is a platform-fixed id
+that is identical on every Creatio environment. Mark that line with a
+`// sonar-allow-hardcoded-id: <reason>` comment, and expect it to be challenged in review.
 
 ## 3. Put things in the right package
 
@@ -60,7 +91,7 @@ touch code that has a debt item, fix it if it's cheap, or at least add tests aro
 - [ ] Unit tests written first, and they pass
 - [ ] `dotnet build MainSolution.slnx -c dev-n8` passes
 - [ ] Change is in the right package, per the responsibility matrix
-- [ ] No new hard-coded ids or business values
+- [ ] No new hard-coded ids or business values: `pwsh tools/sonar/Find-HardcodedIds.ps1 -FailOnIssues` passes
 - [ ] Deployed and checked on the environment (2fs/2db as needed)
 - [ ] Technical debt register updated, if relevant
 - [ ] Diary entry appended to `.codex/workspace-diary.md` for non-trivial work

@@ -6,4 +6,5 @@
     <BuildType Name="dev-nf" />
   </Configurations>
   <Project Path="packages\SQUYacht\Files\SQUYacht.csproj" />
+  <Project Path="tests\SQUYacht\SQUYacht.Tests.csproj" />
 </Solution>

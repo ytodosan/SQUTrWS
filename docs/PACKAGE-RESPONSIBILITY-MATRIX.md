@@ -23,11 +23,11 @@ Read it before you add a schema, data binding, setting or file, so things land i
 | Data model: categories | `SQUYachtCategory`, `SQUCategoryInYacht` | Entity | Category lookup + many-to-many link |
 | Lookups | `SQUYachtDriveType`, `SQUYachtStatus` | Entity | Values seeded in `Data/SQUYachtDriveType_Values`, registered via `Data/Lookup_*` |
 | Server validation | `SQUYachtEvents` (`YachtEntityEventListener`) | Source code (C#) | Price limits on save, read from system settings |
-| Web service | `SQUYachtService` (`YachtService`) | Source code (C#) | `GetMaxPriceByDriveTypeId`, `GetExample` |
+| Web service | `SQUYachtService` (`YachtService`, `YachtAfloatStatusProvider`) | Source code (C#) | `GetMaxPriceByDriveTypeId` (afloat status from `SQUYachtAfloatStatus`), `GetExample` |
 | Processes | `SQUYachtAvgPrice`, `SQUYachtRental3Inserts` | Process | Average price calc; rental generation |
 | Freedom UI pages | `SQUYacht_ListPage`, `SQUYacht_FormPage`, `SQUYacht_Detail`, `SQUYachtAvgPriceMini`, `SQUYachtRentalMini` | Client unit | List / form / detail / mini pages |
 | Business rules & page add-ons | `SQUYachtBusinessRule`, `SQUYacht_FormPageBusinessRule`, `SQUYachtRelatedPage`, `SQUYachtRentalRelatedPage` | Add-on | Field rules and related-page wiring |
-| Configuration | `Data/SysSettings_SQUYachtMinPrice`, `Data/SysSettings_SQUYachtMaxPrice` (+ `SysSettingsValue_*`) | Data binding | Business limits; no hard-coded values in code |
+| Configuration | `Data/SysSettings_SQUYachtMinPrice`, `Data/SysSettings_SQUYachtMaxPrice`, `Data/SysSettings_SQUYachtAfloatStatus` (+ `SysSettingsValue_*`) | Data binding | Business limits and lookup record ids; no hard-coded values in code |
 | Navigation | `Data/SysModule_*`, `SysModuleEntity_*`, `SysModuleInWorkplace_*`, `SysWorkplace_*`, `SysAdminUnitInWorkplace_*`, `SysDetail_*`, `SysImage_SectionIcon_*` | Data binding | Section, workplaces (`MyApps`, `SQUTraining`) and access |
 | Branding | `Files/themes/<id>/`, `Data/SysSettingsValue_*Logo*`, `SysSettingsValue_FaviconImage`, `SysImage_ShellBackground`, `Feature_UsePanelIconBackground`; source assets in `.branding/` | Files + data binding | Sultan Qaboos University theme; see TD-07 in the technical debt file |
 | Unit tests | `tests/SQUYacht/` (not scaffolded yet) | Test project | Must be created with `clio unit-test --package SQUYacht` |

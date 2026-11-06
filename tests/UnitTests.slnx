@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <BuildType Name="dev-n8" />
+    <BuildType Name="dev-nf" />
+  </Configurations>
+  <Project Path="SQUYacht\SQUYacht.Tests.csproj" />
+  <Project Path="..\packages\SQUYacht\Files\SQUYacht.csproj" />
+</Solution>

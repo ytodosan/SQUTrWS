@@ -19,3 +19,6 @@
 # We only keep en-US data
 **/data.??-??.json
 !**/data.en-US.json
+
+# SonarQube custom-rule reports (tools/sonar)
+.sonarqube-reports/
