@@ -18,3 +18,10 @@ Decision: Theme "Sultan Qaboos University" (id 5a1d0c3e-7b2f-4e8a-9c61-2f0b8d4e7
 Discovery: FSM is ON for SQUTr; create-theme writes Files/themes/<id>/ directly. pkg-to-file-system deleted on-disk-only SysSettings_SQUYachtMaxPrice bindings (not in DB) - restored from git; push them with 2db or recreate the setting if needed.
 Files: .branding/*, packages/SQUYacht/Files/themes/, packages/SQUYacht/Data/SysSettingsValue_*Logo*, SysImage_ShellBackground
 Impact: Branding ships with SQUYacht package; source assets kept in .branding/.
+
+## 2026-11-06 - Team docs: strategy, responsibility matrix, technical debt
+Context: User wants shareable team guidance in the repo, wired into agent instructions.
+Decision: Added docs/STRATEGY.md (tests-first: failing unit tests before logic), docs/PACKAGE-RESPONSIBILITY-MATRIX.md, docs/TECHNICAL-DEBT.md (TD-01..TD-12); AGENTS.md gets a "Team documents - read these first" table at the top plus rules in "Non-negotiable rules".
+Discovery: Debt found while surveying: no tests, YachtService Guid parse can throw + hard-coded Afloat GUID + demo GetExample endpoint, listener throws for validation, MaxPrice bindings not in DB, branding in app package, no GitHub CI, broken docs link in AGENTS.md.
+Files: docs/STRATEGY.md, docs/PACKAGE-RESPONSIBILITY-MATRIX.md, docs/TECHNICAL-DEBT.md, AGENTS.md
+Impact: Agents and colleagues have one place for workflow rules, package placement and the debt backlog.

@@ -1,5 +1,16 @@
 # AGENTS.md
 
+## Team documents — read these first
+
+These shared team documents are part of these instructions. Read the matching one **before** you start the
+kind of work listed, and keep them current in the same commit as your change.
+
+| Before you… | Read | It tells you |
+|---|---|---|
+| Write or change **any** logic (C#, web service, process script, page handler) | [docs/STRATEGY.md](./docs/STRATEGY.md) | Tests-first workflow: write failing unit tests **before** the logic, design for testability, definition of done |
+| Add a schema, data binding, system setting, file or package dependency | [docs/PACKAGE-RESPONSIBILITY-MATRIX.md](./docs/PACKAGE-RESPONSIBILITY-MATRIX.md) | Which package owns what, where new work goes, who is responsible |
+| Touch existing code, take a shortcut, or plan a refactor | [docs/TECHNICAL-DEBT.md](./docs/TECHNICAL-DEBT.md) | Known debt in the area you're touching; add a row for any new shortcut |
+
 ## Repository structure
 
 This is a repository created by `clio` for `Creatio` CRM development. Use this file as a workspace-level template for any clio-based project.
@@ -131,8 +142,10 @@ Paging uses `options.pagingConfig { rowsOffset, rowCount }`; sorting uses
 ## Non-negotiable rules
 
 - Never throw for expected business/validation flow. Return error-as-value (e.g. `ErrorOr`) where that pattern exists.
-- Create/update unit tests for new or changed production code unless explicitly told otherwise.
+- **Tests first:** write (or update) failing unit tests **before** writing new or changed production logic, then make them pass. See [docs/STRATEGY.md](./docs/STRATEGY.md) §1.
 - Build (and run tests, where they exist) for your changes unless explicitly told otherwise.
+- Put every change in the package that owns it per [docs/PACKAGE-RESPONSIBILITY-MATRIX.md](./docs/PACKAGE-RESPONSIBILITY-MATRIX.md). Never use `Custom`.
+- Record any shortcut you take or find in [docs/TECHNICAL-DEBT.md](./docs/TECHNICAL-DEBT.md) in the same commit.
 - Path-level `AGENTS.md` files override this one for their subtree.
 
 ## Agent usage guidance
