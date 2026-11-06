@@ -3,14 +3,13 @@
     {
       "Row": [
         {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "1c1fe93e-f0c0-46ce-8096-bbcc8dec6dd9"
+        },
+        {
           "SchemaColumnUId": "0fde6f1e-22c5-48c7-9c89-6f0031e270de",
           "Value": "b7ba97a0-6e2e-41f0-8970-21e3713b1b21",
           "DisplayValue": "Yacht afloat status"
-        },
-        {
-          "SchemaColumnUId": "8f1984bb-7bef-4220-9b49-9a12d0ebcd68",
-          "Value": "a29a3ba5-4b0d-de11-9a51-005056c00008",
-          "DisplayValue": "All employees"
         },
         {
           "SchemaColumnUId": "23c7dde8-7cf5-4f18-9d76-0fa4179ee931",
@@ -25,8 +24,9 @@
           "Value": false
         },
         {
-          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
-          "Value": "1c1fe93e-f0c0-46ce-8096-bbcc8dec6dd9"
+          "SchemaColumnUId": "8f1984bb-7bef-4220-9b49-9a12d0ebcd68",
+          "Value": "a29a3ba5-4b0d-de11-9a51-005056c00008",
+          "DisplayValue": "All employees"
         },
         {
           "SchemaColumnUId": "af6013ce-7387-4619-b4f4-30c4276fcfac",
@@ -34,7 +34,7 @@
         },
         {
           "SchemaColumnUId": "b1ffd2d8-2bd3-4c46-b9c0-782afb0996c0",
-          "Value": 0
+          "Value": 0.00
         },
         {
           "SchemaColumnUId": "b36bfa07-34c7-45b1-a2ee-39e653034ba0",

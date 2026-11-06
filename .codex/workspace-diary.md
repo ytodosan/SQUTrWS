@@ -46,3 +46,10 @@ Decision: Lookup SysSettings `SQUYachtAfloatStatus` (ref SQUYachtStatus, default
 Discovery: SysSettingsValue DB-first binding fails with `Value "TextValue" was not found` unless TextValue/IntegerValue/FloatValue/BooleanValue are passed in the row. A concurrent session's 2fs deleted the MaxPrice bindings mid-task (TD-06 still open); it restored them before committing. Page JS GUIDs are all designer `"id"` entries - the rule skips those.
 Files: packages/SQUYacht/Schemas/SQUYachtService/SQUYachtService.cs, packages/SQUYacht/Data/SysSettings*_SQUYachtAfloatStatus/, tests/SQUYacht/YachtAfloatStatusProviderTests.cs, tools/sonar/Find-HardcodedIds.ps1, sonar-project.properties, docs/STRATEGY.md, docs/TECHNICAL-DEBT.md
 Impact: Lookup ids follow the setting+binding pattern; the rule catches new GUID literals before review.
+
+## 2026-11-06 - Three extra SQU theme variants for profile selection
+Context: Students asked for several prototypes selectable from the theme picker instead of one.
+Decision: Added themes in SQUYacht (all IBM Plex Sans Arabic): "SQU Academic Purple" (#733380 / #1f4ac2 / #e9a455, id ...4e01), "SQU Campus Light Blue" (#008fba / #1f4ac2 / #e9a455, ...4e02), "SQU Heritage Maroon" (#7d2626 / #211f1f / #d1a22a, ...4e03). Existing "Sultan Qaboos University" (Dark Blue) remains applied to Supervisor; default theme unchanged.
+Discovery: SQU Building #ad9482 fails readability as secondary (2.86:1) - used SQU Black instead.
+Files: packages/SQUYacht/Files/themes/8c2e4f61-3a5b-4d7e-9f10-6b2a1c3d4e0{1,2,3}/
+Impact: Users pick a theme in their profile; logos/background are shared across all themes.

@@ -3,6 +3,10 @@
     {
       "Row": [
         {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "b7ba97a0-6e2e-41f0-8970-21e3713b1b21"
+        },
+        {
           "SchemaColumnUId": "13aad544-ec30-4e76-a373-f0cff3202e24",
           "Value": "SQUYachtAfloatStatus"
         },
@@ -13,10 +17,6 @@
         {
           "SchemaColumnUId": "764cd95a-59b3-4060-b17f-2797d5c76aaa",
           "Value": false
-        },
-        {
-          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
-          "Value": "b7ba97a0-6e2e-41f0-8970-21e3713b1b21"
         },
         {
           "SchemaColumnUId": "b2280617-35f9-4006-8634-c557a2e121c2",
