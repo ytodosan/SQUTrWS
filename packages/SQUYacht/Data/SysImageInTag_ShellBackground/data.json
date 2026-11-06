@@ -1,0 +1,22 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "61ddcbe7-8a39-4c59-9761-d7154a4ff18f"
+        },
+        {
+          "SchemaColumnUId": "203d4062-bc4d-71d4-72a7-5c4cf729dd11",
+          "Value": "273c2402-7cae-456b-a9c4-067d2024f1a7",
+          "DisplayValue": "shell_background"
+        },
+        {
+          "SchemaColumnUId": "d91c10e6-ad50-7c41-6832-a27a6ea0359b",
+          "Value": "f3d8c65f-d9a3-4439-b080-05c2b51b53d3",
+          "DisplayValue": "squ-background.svg"
+        }
+      ]
+    }
+  ]
+}
