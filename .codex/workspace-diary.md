@@ -60,3 +60,10 @@ Decision: Shell background (CrtBackgroundConfig) is environment-wide, so the mar
 Discovery: Shell adds the theme cssClassName to <body> (themeDomService.applyThemeClassToBody); crt-app-background renders img.image.main + img.image.glassmorphism inside .image-container. Rebuilding this theme with build-theme drops the override - re-append the block marked "SQU maroon background override".
 Files: packages/SQUYacht/Files/themes/8c2e4f61-3a5b-4d7e-9f10-6b2a1c3d4e03/theme.css, .branding/squ-background-maroon.svg
 Impact: Pattern for per-theme backgrounds without changing the global setting.
+
+## 2026-11-30 - Unit tests for SQUYachtSizeClassifier (CI/CD course dry run)
+Context: Trainer published source-code schema `SQUYachtSizeClassifier.IsSuperyacht(int length)` (24 m threshold, 0 = unknown length) in Studio for the CI/CD course's unit-test step and asked Claude to write its tests.
+Decision: Added `SQUYachtSizeClassifierTests` in the existing clio-scaffolded project, matching its style (NUnit + FluentAssertions, `Category = "UnitTests"`): constant check + 5 `[TestCase]`s (23, 24 boundary, 40, 0 sentinel, -5).
+Discovery: clio knowledge base (libraryVersion 1.15.282) has no guide for plain source-code-schema unit tests and no framework-detection rule. Its build line `dotnet build MainSolution.slnx -c dev-nf` FAILS here (CoreLibPath resolves to C:\Dev\bin; package csproj does not import .build-props). Works with CoreTargetFramework=net472, CoreLibPath=<ws>\.application\net-framework\core-bin, RelativePkgFolderPath=<ws>\.application\net-framework\packages, then `dotnet test tests/UnitTests.slnx -c dev-nf` -> 11/11 passed. `clio unit-test --package SQUYacht` on an existing project is a silent no-op ("Done").
+Files: tests/SQUYacht/SQUYachtSizeClassifierTests.cs
+Impact: Same env vars as the course's tasks\run-tests.cmd are required; don't rely on the KB's plain build command.
