@@ -25,4 +25,4 @@ jobs:
 
       - name: Run unit tests
         shell: powershell
-        run: .\tasks\run-tests.cmd
+        run: .\tasks\run-test.cmd
