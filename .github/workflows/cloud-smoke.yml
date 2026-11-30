@@ -1,8 +1,6 @@
 name: Yachts - cloud smoke
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 jobs:
